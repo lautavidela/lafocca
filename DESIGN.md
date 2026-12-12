@@ -32,11 +32,6 @@ typography:
     fontWeight: 950
     lineHeight: 1.3
     letterSpacing: "0.015em"
-  choice:
-    fontFamily: "DM, sans-serif"
-    fontSize: "clamp(14px, 1.17cqi, 23px)"
-    fontWeight: 750
-    lineHeight: 1.3
   annotation:
     fontFamily: "Caveat, cursive"
     fontSize: "4.4cqi"
@@ -70,13 +65,6 @@ components:
   button-order-hover:
     backgroundColor: "{colors.paper}"
     textColor: "{colors.ink-order}"
-  choice:
-    textColor: "{colors.paper}"
-    typography: "{typography.choice}"
-    rounded: "{rounded.pill}"
-  choice-selected:
-    backgroundColor: "{colors.paper}"
-    textColor: "{colors.blue}"
   nav-back:
     typography: "{typography.nav}"
     rounded: "{rounded.pill}"
@@ -120,7 +108,7 @@ Fotografías de bordes rectos y títulos compactos. Botones con extremos semicir
 ## Components
 
 - La **navegación** enlaza secciones y la carta. En pantallas pequeñas se despliega desde el ícono de menú.
-- El **selector** cambia la imagen, el rótulo y la consulta de WhatsApp. El muestrario enlaza las fichas de la carta.
+- La **portada** muestra la Boule sin rótulo. El botón de WhatsApp consulta por esa focaccia. El selector está en «Entre panes, todo mejor» y enlaza las cuatro fichas de la carta.
 - La **foca** brinda al tocarla. La galería avanza al desplazarse y se ve completa con movimiento reducido.
 - El **envoltorio** abre la carta al hacer clic. Se puede omitir la transición con el enlace directo.
 - La **carta** combina filtros y búsqueda. El detalle de producto amplía la foto y permite elegir cantidad. La comanda muestra cantidades, importes orientativos, modalidad y acceso al borrador de WhatsApp.

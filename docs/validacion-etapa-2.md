@@ -4,6 +4,10 @@ GATE: OPEN 33 (rounds used up)
 
 12 de diciembre de 2026. La revisión independiente de Impeccable dio **ship** tras verificar las correcciones. La herramienta de consistencia de design-taste-frontend agotó tres pasadas con 33 hallazgos abiertos y 36 avisos. Se conservó la dirección de campaña elegida por el cliente.
 
+## Portada actualizada
+
+La portada actual muestra la Boule sin selector, nombre visible ni flecha. El botón «Pedí esta focca» prepara la consulta por la Boule. La selección de las cuatro focaccias se mantiene en «Entre panes, todo mejor». Se repitieron las pruebas de Chrome en escritorio y emulación táctil, y se comprobó que la portada entra en la pantalla sin desbordar en anchos de 320, 360, 390, 768, 1366, 1440 y 1920 px. Las métricas y el control de consistencia registrados más abajo corresponden a la versión anterior a este ajuste.
+
 ## Evidencia
 
 Las vistas de [escritorio](muestra-escritorio.jpg) y [celular](muestra-celular.jpg) reúnen nueve secciones, la carta, el detalle y el pedido. [Apertura del papel](apertura.jpg) incluye fotogramas de la transición al pulsar Enter.
@@ -14,7 +18,7 @@ La revisión independiente pidió WhatsApp directo en delivery y ubicación, qui
 
 ## Pruebas funcionales
 
-Se ejecutaron `npm.cmd run assets`, `npm.cmd run build`, `npm.cmd test` y `npm.cmd run review`. La prueba final pasó en Chrome de escritorio a 1366 px y en emulación táctil de 390 px con movimiento reducido. Se validaron indexación, rutas, secciones, selector del hero y consulta, destinos comerciales, menú móvil, flechas del muestrario, capas, paquete, regreso, filtros, búsqueda sin tildes y estado sin resultados. Se abrieron fichas desde enlaces directos y se probaron Escape, recarga, atrás y adelante.
+Se ejecutaron `npm.cmd run assets`, `npm.cmd run build`, `npm.cmd test` y `npm.cmd run review`. La prueba final pasó en Chrome de escritorio a 1366 px y en emulación táctil de 390 px con movimiento reducido. Se validaron indexación, rutas, secciones, producto destacado y consulta, destinos comerciales, menú móvil, flechas del muestrario, capas, paquete, regreso, filtros, búsqueda sin tildes y estado sin resultados. Se abrieron fichas desde enlaces directos y se probaron Escape, recarga, atrás y adelante.
 
 Se probaron cantidades, eliminación individual, última unidad, vaciado, persistencia, datos opcionales y modalidad. El reloj se fijó a mediodía de Mendoza. El sitio indica el horario hasta la 01:00 y deja consultar a cualquier hora. No muestra estado de apertura en tiempo real.
 

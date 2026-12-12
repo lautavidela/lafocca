@@ -4,7 +4,7 @@ import {pathToFileURL} from 'node:url'
 import {once} from 'node:events'
 import {server} from './serve.js'
 import {validCart} from '../src/cart.js'
-import {products,venue,ask} from '../src/data.js'
+import {byId,products,venue,ask} from '../src/data.js'
 const host=server().listen(0,'127.0.0.1')
 await once(host,'listening')
 const base='http://127.0.0.1:'+host.address().port+'/'
@@ -39,11 +39,16 @@ try{
   assert.equal(await href('.facts a'),venue.map)
   assert.equal(await href('.insta'),venue.instagram)
   assert.ok(!/Propuestas/.test(await p.locator('body').innerText()))
+  const boule=byId('boule')
+  assert.equal(await p.locator('.hero img').count(),1)
+  assert.equal(await p.locator('.hero fieldset,.hero input,.hero .tag').count(),0)
+  assert.doesNotMatch(await sel('.hero').innerText(),/boule|elegí tu focca/i)
+  assert.equal(await href('.hero .order'),ask(boule.name))
+  await sel('.showcase img').evaluate(el=>el.decode())
+  assert.ok((await sel('.showcase img').evaluate(el=>el.currentSrc)).includes(boule.mainImage))
+  assert.equal(await p.locator('#focaccias [data-pick]').count(),4)
   for(const item of products){
-    await click('.choice input[value="'+item.id+'"]')
-    await visible('.showcase[data-product="'+item.id+'"]')
-    assert.equal(await href('.choice .order'),ask(item.name))
-    assert.ok((await sel('.showcase img').getAttribute('src')).includes(item.mainImage))
+    assert.equal(await href('#plato-'+item.id+' .dish-link'),'menu/?producto='+item.slug)
   }
   await click('.seal-sticker')
   if(mobile){

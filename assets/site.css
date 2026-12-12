@@ -21,7 +21,7 @@ dialog .dismiss{position:absolute;right:18px;top:18px;z-index:3}
 .apricot,.cream{background:var(--bg);color:var(--ink)}
 .apricot .btn--xl:hover{background:var(--paper)}
 .frame{width:min(100% - var(--pad) * 2,1550px);margin-inline:auto}
-.tag,.hand{font-family:Caveat,cursive}
+.hand{font-family:Caveat,cursive}
 .up .icon{rotate:-90deg}
 footer{--bg:var(--orange);--ink:var(--navy);background:var(--bg);color:var(--ink);padding:clamp(44px,6vw,110px) 0 26px;font-weight:750}
 .foot-links{display:flex;gap:36px;justify-content:space-between;align-items:flex-start;font-size:clamp(15px,1.28vw,22px)}
