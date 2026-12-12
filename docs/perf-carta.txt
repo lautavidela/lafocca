@@ -1,0 +1,55 @@
+
+perf dist/menu/index.html @ 1440px
+  PASS  host CPU load (before/after)               12/11 %        
+  PASS  total transfer                             557.6 KiB      html 7.6K  css 7K  js 4.2K  font 54.6K  img 475K  other 9.2K
+  PASS  requests                                   14             13 by load
+  PASS  images bytes                               475 KiB        5 files
+  PASS  largest image                              100 KiB        photos/atuel-480.webp
+  PASS  JS parsed                                  8.3 KiB        1 files, 4.2K gz
+  PASS  CSS                                        7 KiB          3 files
+  WARN  font families                              3              DM, Anton, Condensada
+  PASS  font files                                 2              54.6K
+  PASS  font bytes                                 54.6 KiB       
+  PASS  images without width+height                0              
+  PASS  below-fold images not lazy                 0              
+  PASS  oversized images (natural > 2.2x shown)    0              
+  PASS  WebGL live at load                         0              
+  PASS  WebGL live at bottom                       0              
+  PASS  WebGL peak live                            0              0 contexts made in all
+  PASS  long tasks                                 0              runs 1, , max 0ms
+  PASS  blocking time                              0 ms           runs 1,  ms; at load 0ms
+  PASS  FCP (CPU, relative)                        164 ms         
+  PASS  LCP (CPU, relative)                        164 ms         img.food
+  PASS  layout shift                               0.011          at load 0.011
+  PASS  modules loaded, never mounted              0              
+  PASS  broken requests                            0              
+  PASS  page height                                2.7 screens    DOM 291 nodes
+
+perf dist/menu/index.html @ 390px
+  PASS  host CPU load (before/after)               12/11 %        
+  PASS  total transfer                             555.9 KiB      html 7.6K  css 7K  js 4.2K  font 54.6K  img 475K  other 7.6K
+  PASS  requests                                   13             12 by load
+  PASS  images bytes                               475 KiB        5 files
+  PASS  largest image                              100 KiB        photos/atuel-480.webp
+  PASS  JS parsed                                  8.3 KiB        1 files, 4.2K gz
+  PASS  CSS                                        7 KiB          3 files
+  WARN  font families                              3              DM, Anton, Condensada
+  PASS  font files                                 2              54.6K
+  PASS  font bytes                                 54.6 KiB       
+  PASS  images without width+height                0              
+  PASS  below-fold images not lazy                 0              
+  PASS  oversized images (natural > 2.2x shown)    0              
+  PASS  WebGL live at load                         0              
+  PASS  WebGL live at bottom                       0              
+  PASS  WebGL peak live                            0              0 contexts made in all
+  PASS  long tasks                                 0              runs 1, , max 0ms
+  PASS  blocking time                              0 ms           runs 1,  ms; at load 0ms
+  PASS  FCP (CPU, relative)                        96 ms          
+  PASS  LCP (CPU, relative)                        124 ms         img.food
+  PASS  layout shift                               0.000          at load 0.000
+  PASS  modules loaded, never mounted              0              
+  PASS  broken requests                            0              
+  PASS  page height                                2.9 screens    DOM 291 nodes
+
+SUMMARY dist/menu/index.html: 0 FAIL, 2 WARN  -> WARN
+

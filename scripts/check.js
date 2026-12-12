@@ -1,107 +1,170 @@
 import {chromium} from 'playwright-core'
-import {mkdir} from 'node:fs/promises'
-import {pathToFileURL} from 'node:url'
 import assert from 'node:assert/strict'
-import {products, venue, ask} from '../src/data.js'
-import sharp from 'sharp'
-
-const out='.impeccable/review'
-await mkdir(out,{recursive:true})
-const browser=await chromium.launch(process.env.BROWSER_PATH ? {executablePath:process.env.BROWSER_PATH} : {channel:'chrome'})
-const errors=[]
-const sizes=[[1440,900],[1920,1080],[1366,768],[1024,768],[820,1180],[768,1024],[390,844],[360,800],[320,640],[844,390]]
-const quick=process.argv.includes('--quick')
-const url=id=>pathToFileURL(process.cwd()+'/dist/'+id+'.html').href
-const page=await browser.newPage({reducedMotion:'reduce'})
-page.on('console',msg=>{if(msg.type()==='error'||msg.type()==='warning')errors.push(msg.text())})
-page.on('pageerror',err=>errors.push(err.message))
-page.on('requestfailed',req=>{if(!req.failure().errorText.includes('ABORTED'))errors.push(req.url())})
+import {pathToFileURL} from 'node:url'
+import {once} from 'node:events'
+import {server} from './serve.js'
+import {validCart} from '../src/cart.js'
+import {products,venue,ask} from '../src/data.js'
+const host=server().listen(0,'127.0.0.1')
+await once(host,'listening')
+const base='http://127.0.0.1:'+host.address().port+'/'
+const browser=await chromium.launch({channel:'chrome'})
+const issues=[]
+assert.deepEqual([...validCart([['atuel',2],['missing',1],['boule',-6],['km0',1.5],null])],[['atuel',2]])
 try{
- for(const id of ['index','sandwich','modo','plan']) {
-  for (const [width,height] of sizes) {
-    if(quick && ![1440,390,768].includes(width))continue
-    await page.setViewportSize({width,height})
-    await page.goto(url(id))
-    await page.evaluate(async()=>{await document.fonts.ready;await Promise.all([...document.images].filter(i=>i.loading!=='lazy').map(i=>i.decode()))})
-    const metrics=await page.evaluate(()=>({
-      width:document.documentElement.scrollWidth,height:document.documentElement.scrollHeight,
-      small:[...document.querySelectorAll('a:not(.skip-link),button,input')].filter(a=>a.clientWidth&&a.getBoundingClientRect().height<43).map(a=>a.className)
-    }))
-    if(metrics.width>width||metrics.height>height+2||metrics.small.length) console.log(id,width,height,metrics)
-    if(metrics.width>width)errors.push('overflow '+id+' '+width)
-    const name=out+'/'+id+'-'+width
-    const shot=await page.screenshot({path:name+'.png',fullPage:true})
-    await sharp(shot).resize({width:Math.min(width,850)}).jpeg({quality:87}).toFile(name+'.jpg')
-  }
-  console.log('capturas',id)
+ for(const path of ['','menu','menu/','menu/index.html','sandwich.html']){
+   const r=await fetch(base+path)
+   assert.equal(r.status,200)
+   assert.match(r.headers.get('X-Robots-Tag'),/noindex/)
+   assert.ok(!(await r.text()).includes('${'))
  }
- if(!quick){
-  await page.setViewportSize({width:1366,height:768})
-  await page.emulateMedia({reducedMotion:'no-preference'})
-  await page.goto(url('index'))
-  await page.keyboard.press('Tab')
-  assert.equal(await page.locator(':focus').getAttribute('href'),'#top')
-  for(const id of ['sandwich','modo','plan']){
-    await page.locator('a.'+id).click()
-    await page.waitForURL(url(id))
-    assert.equal(await page.locator('.insta').getAttribute('href'),venue.instagram)
-    assert.equal(await page.locator('.facts a').getAttribute('href'),venue.map)
-    await page.waitForTimeout(1250)
-    await page.screenshot({path:out+'/'+id+'-motion.png'})
-    if(id==='sandwich'){
-      const sticker=page.getByRole('button',{name:'Brindá con la foca'})
-      await sticker.focus()
-      await page.keyboard.press('Enter')
-      assert.ok(await sticker.locator('.toast').evaluate(el=>el.getAnimations().length))
-      await page.locator('input').first().focus()
-      for(const product of products.slice(1)){
-        await page.keyboard.press('ArrowRight')
-        await page.locator('.showcase[data-product="'+product.id+'"]').waitFor({timeout:3500})
-        assert.ok(await sticker.locator('.shades').evaluate(el=>el.getAnimations().length))
-        await page.waitForTimeout(950)
-        await page.screenshot({path:out+'/sandwich-'+product.id+'.jpg'})
-        assert.equal(await page.locator('.order').getAttribute('href'),ask(product.name))
-        assert.equal(await page.locator('.tag span').textContent(),product.name)
-      }
-      await page.locator('label').first().click()
-      assert.equal(await page.locator('.order').getAttribute('href'),ask(products[0].name))
-    }
-    if(id==='modo'){
-      await page.locator('.friend').click()
-      assert.ok(await page.locator('.toast').evaluate(el=>el.getAnimations().length))
-      await page.locator('.activate').click()
-      await page.locator('dialog[open]').waitFor()
-      assert.deepEqual(await page.locator('.dish').evaluateAll(list=>list.map(el=>el.getAttribute('href'))),products.map(p=>ask(p.name)))
-      await page.keyboard.press('Escape')
-      assert.ok(await page.locator('.activate:focus').count())
-    }
-    if(id==='plan'){
-      assert.equal(await page.locator('.directions').getAttribute('href'),venue.map)
-      for(const key of ['cenital','fachada','sesion','amigos']) {
-        await page.locator('.swap').click()
-        await page.locator('.main-photo .'+key).waitFor({timeout:3500})
-        await page.waitForTimeout(750)
-        await page.screenshot({path:out+'/plan-'+key+'.jpg'})
-      }
-    }
-    await page.locator('.back').click()
-    await page.waitForURL(url('index'))
+ assert.equal((await fetch(base+'src/data.js')).status,404)
+ for(const mobile of [false,true]){
+  const context=await browser.newContext({viewport:mobile?{width:390,height:844}:{width:1366,height:768},hasTouch:mobile,reducedMotion:mobile?'reduce':'no-preference',timezoneId:'America/Argentina/Mendoza'})
+  await context.route('**/*',r=>r.request().url().startsWith('https:')?r.abort():r.continue())
+  const p=await context.newPage()
+  p.on('pageerror',e=>issues.push(e.message))
+  p.on('console',m=>{if(m.type()==='error')issues.push(m.text())})
+  p.on('response',r=>{if(r.status()>=400) issues.push(r.url())})
+  p.setDefaultTimeout(4800)
+  const sel=s=>p.locator(s).first()
+  const click=s=>mobile?sel(s).tap():sel(s).click()
+  const href=s=>sel(s).getAttribute('href')
+  const visible=s=>sel(s).waitFor({state:'visible'})
+  const hidden=s=>sel(s).waitFor({state:'hidden'})
+  const message=async()=>{const h=await href('.send');assert.ok(h.startsWith(venue.whatsapp+'?text='));return new URL(h).searchParams.get('text')}
+  await p.clock.setFixedTime(new Date('2026-12-12T12:00:00-03:00'))
+  await p.goto(base)
+  assert.equal(await p.locator('main > section').count(),9)
+  assert.equal(await href('.facts a'),venue.map)
+  assert.equal(await href('.insta'),venue.instagram)
+  assert.ok(!/Propuestas/.test(await p.locator('body').innerText()))
+  for(const item of products){
+    await click('.choice input[value="'+item.id+'"]')
+    await visible('.showcase[data-product="'+item.id+'"]')
+    assert.equal(await href('.choice .order'),ask(item.name))
+    assert.ok((await sel('.showcase img').getAttribute('src')).includes(item.mainImage))
   }
-  const mobile=await browser.newPage({viewport:{width:360,height:800},isMobile:true,hasTouch:true,reducedMotion:'reduce'})
-  for(const id of ['sandwich','modo','plan']){
-    await mobile.goto(url(id))
-    if(id==='sandwich'){
-      const sticker=mobile.getByRole('button',{name:'Brindá con la foca'})
-      await sticker.tap()
-      assert.equal(await sticker.locator('.toast').evaluate(el=>el.getAnimations().length),0)
-      assert.equal(await sticker.locator('.flash').first().evaluate(el=>getComputedStyle(el).opacity),'1')
-    }
-    await mobile.locator(id==='modo'?'.activate':id==='plan'?'.swap':'input[value="boule"]').tap()
-    await mobile.locator(id==='modo'?'dialog[open]':id==='plan'?'.main-photo .cenital':'.showcase[data-product="boule"]').waitFor({timeout:3500})
-    await mobile.screenshot({path:out+'/'+id+'-touch.png'})
-    if(id==='modo')await mobile.locator('.dismiss').tap()
+  await click('.seal-sticker')
+  if(mobile){
+    await click('.burger')
+    await click('#mobile-nav a[href="#focaccias"]')
+    await hidden('#mobile-nav')
+    assert.ok(p.url().endsWith('#focaccias'))
+    await click('[data-pick="1"]')
+  }else{
+    await visible('#modo.is-live')
+    await sel('[data-pick="0"]').press('ArrowRight')
   }
+  await visible('#plato-boule')
+  assert.equal(await href('#plato-boule .dish-link'),'menu/?producto=boule')
+  await click('.stack-actions button')
+  await visible('.stack.open')
+  await click('.stack-actions button')
+  await hidden('.stack.open')
+  await click('.unfold')
+  if(!mobile) await visible('.opening')
+  await p.waitForURL(base+'menu/')
+  await p.goBack()
+  await visible('.unfold')
+  await hidden('.opening')
+  assert.ok((await href('.delivery')).startsWith(venue.whatsapp+'?text='))
+  assert.equal(await href('#ubicacion a[href*="wa.me"]'),venue.whatsapp)
+  await click('.way[href*="delivery"]')
+  await p.waitForURL(/menu\/\?modalidad=delivery/)
+  await click('.open-ticket')
+  await visible('.empty')
+  await p.keyboard.press('Escape')
+  await hidden('.ticket')
+  await click('[data-filter=bebidas]')
+  await hidden('.catalog')
+  await visible('.bar')
+  await click('[data-filter=focaccias]')
+  await sel('input[type=search]').fill('RUCULA')
+  assert.equal(await p.locator('article:visible').count(),1)
+  await visible('[data-id=salitroso]')
+  await sel('input[type=search]').fill('Pistacho')
+  await click('[data-id=boule] .entry')
+  await visible('.detail')
+  await p.reload()
+  await visible('.detail')
+  assert.equal(await href('.consult'),ask('Boule'))
+  await click('.detail [data-plus]')
+  await click('.add')
+  await hidden('.detail')
+  await visible('.dock')
+  assert.equal(await sel('.dock b').textContent(),'2')
+  await sel('input[type=search]').fill('imposible')
+  await visible('.no-match')
+  await click('.reset')
+  await click('[data-id=salitroso] .quick')
+  await click('[data-id=atuel] .quick')
+  await click('.dock')
+  await visible('.filled')
+  assert.ok(await sel('[name=method][value=delivery]').isChecked())
+  assert.equal(await sel('.dock b').textContent(),'4')
+  assert.equal(await sel('.menu-nav .open-ticket').getAttribute('aria-label'),'Ver pedido, 4 focaccias')
+  assert.match(await sel('.sums').textContent(),/orientativo.*34.800/)
+  assert.match(await sel('[data-row=atuel] .partial').textContent(),/confirmar/)
+  const text=await message()
+  assert.match(text,/2 x Boule\n1 x Salitroso\n1 x Atuel/)
+  assert.match(text,/Modalidad: Delivery/)
+  assert.doesNotMatch(text,/Dirección:|Nombre:|Observaciones:|\$/)
+  await sel('#customer').fill('José')
+  await sel('#address').fill('Prueba 123 & Ñ')
+  await sel('#notes').fill('¿Sí? + #1')
+  assert.match(await message(),/José\nDirección: Prueba 123 & Ñ\nObservaciones: ¿Sí\? \+ #1/)
+  assert.ok(!(await p.evaluate(()=>JSON.stringify(localStorage))).includes('José'))
+  assert.ok(!p.url().includes('Prueba'))
+  await click('[value=takeaway]+span')
+  await hidden('#address')
+  assert.doesNotMatch(await message(),/Dirección:/)
+  assert.match(await message(),/Modalidad: Takeaway/)
+  assert.equal(await sel('.send').getAttribute('target'),'_blank')
+  await p.reload()
+  await visible('.filled')
+  assert.equal(await sel('#customer').inputValue(),'')
+  assert.match(await message(),/2 x Boule\n1 x Salitroso\n1 x Atuel/)
+  await click('[data-row=boule] [data-minus]')
+  await click('[data-row=atuel] .remove')
+  await click('[data-row=salitroso] [data-plus]')
+  assert.match(await message(),/1 x Boule\n2 x Salitroso/)
+  await click('.clear')
+  await visible('.empty')
+  await click('.empty .return')
+  await hidden('.ticket')
+  await click('[data-id=km0] .quick')
+  await click('.dock')
+  await click('.row [data-minus]')
+  await visible('.empty')
+  await p.goto(base+'menu/?producto=atuel')
+  await visible('.detail')
+  await p.keyboard.press('Escape')
+  await hidden('.detail')
+  await click('[data-id=km0] .entry')
+  await visible('.detail')
+  await p.goBack()
+  await hidden('.detail')
+  await p.goForward()
+  await visible('.detail')
+  await click('.detail .dismiss')
+  await hidden('.detail')
+  await click('.menu-nav .home')
+  await visible('.showcase')
+  await p.goto(pathToFileURL(process.cwd()+'/dist/index.html').href)
+  await click('.nav-menu')
+  await visible('.catalog')
+  await click('[data-id=boule] .entry')
+  await visible('.detail')
+  await click('.add')
+  await hidden('.detail')
+  await click('.dock')
+  assert.match(await message(),/1 x Boule/)
+  await context.close()
+  console.log('OK • '+(mobile?'390 táctil, movimiento reducido':'1366 escritorio, movimiento activo')+' • portada, carta, historial, carrito, borrador y acceso local')
  }
- assert.deepEqual([...new Set(errors)].slice(0,4),[])
- console.log('OK')
-}finally{await browser.close()}
+ assert.deepEqual(issues,[])
+}finally{
+ await browser.close()
+ host.close()
+}

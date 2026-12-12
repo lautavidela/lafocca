@@ -1,13 +1,15 @@
 import './kit/motion.js'
 import * as lib from '../assets/moments/lib.js'
 import develop from '../assets/moments/picture-develops/moment.js'
-import {products, scenes, ask, srcset, photo} from './data.js'
+import chapters from '../assets/moments/photo-chapters/moment.js'
+import {products, ask, srcset, photo} from './data.js'
 
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
 const fine = window.matchMedia('(pointer:fine) and (hover:hover)')
 
 // Local files can't import ES modules in Chrome. Use the same effect bundled for offline viewing.
 function developLocally() {
+  chapters(document.querySelector('#modo'),{},lib)
   document.querySelectorAll('[data-moment="picture-develops"]').forEach(frame=>{
     develop(frame,JSON.parse(frame.dataset.momentOpts),lib)
   })
@@ -54,7 +56,7 @@ function productChoice(stage) {
   drift(stage.querySelector('.float'),32)
   const photo = stage.querySelector('img')
   const name = stage.querySelector('.tag span')
-  const order = document.querySelector('.order')
+  const order = document.querySelector('.choice .order')
   const sticker = stage.querySelector('.seal-sticker')
   sticker.addEventListener('click',()=>cheers(sticker))
   let request=0
@@ -64,7 +66,7 @@ function productChoice(stage) {
     order.href = ask(product.name)
     order.setAttribute('aria-label','Pedí esta focca · ' + product.name + ' por WhatsApp')
     try {
-      const next = await prepare(photo,product.id)
+      const next = await prepare(photo,product.mainImage)
       if(pending!==request) return
       replace(photo,next,'Recreación del sándwich ' + product.name + ' en pan de focaccia')
       stage.dataset.product=product.id
@@ -102,51 +104,9 @@ function cheers(friend) {
   })
 }
 
-function mascot(friend) {
-  drift(friend,14)
-  function toast() {
-    cheers(friend)
-    document.querySelectorAll('.cheers .flash').forEach(s=>animate(s,[{scale:1},{scale:1.65},{scale:1}],720))
-  }
-  friend.addEventListener('click',toast)
-  const activate=document.querySelector('.activate')
-  activate.addEventListener('pointerenter',toast)
-  const menu=document.querySelector('dialog')
-  activate.addEventListener('click',()=>menu.showModal())
-  menu.querySelector('.dismiss').addEventListener('click',()=>menu.close())
-  menu.addEventListener('click',e=>{if(e.target===menu) menu.close()})
+import {landing} from './landing.js'
+if(location.protocol==='file:'){
+  document.querySelectorAll('a[href^="menu/"]').forEach(link=>link.setAttribute('href',link.getAttribute('href').replace('menu/','menu/index.html')))
 }
-
-function postcards(collage) {
-  drift(collage,19)
-  const frames=[...collage.querySelectorAll('.snapshot img')]
-  const status=collage.querySelector('[role=status]')
-  let request=0
-  const pairs=[[0,1],[2,3],[1,0],[3,2]]
-  collage.querySelector('.swap').addEventListener('click',async()=>{
-    const pending=++request
-    const pair=pairs[pending%pairs.length].map(i=>scenes[i])
-    try {
-      const images=await Promise.all(pair.map((s,i)=>prepare(frames[i],s.id,s.sizes)))
-      if(pending!==request) return
-      frames.forEach((img,i)=>{
-        replace(img,images[i],pair[i].alt)
-        img.className=pair[i].id
-        animate(img.closest('.snapshot'),[
-          {translate:i?'-9% 4%':'6% -3%',clipPath:'inset(0 0 90% 0)'},
-          {translate:'0 0',clipPath:'inset(0)'}
-        ],i?730:560)
-      })
-      status.textContent=pair.map(s=>s.alt).join('. ')
-    } catch {
-      status.textContent='No pudimos cargar la postal. Probá de nuevo.'
-    }
-  })
-}
-
-const showcase=document.querySelector('.showcase')
-const friend=document.querySelector('.friend')
-const collage=document.querySelector('.collage')
-if(showcase) productChoice(showcase)
-if(friend) mascot(friend)
-if(collage) postcards(collage)
+productChoice(document.querySelector('.showcase'))
+landing(reduced,animate,cheers)

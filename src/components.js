@@ -4,9 +4,11 @@ import { ask, venue, photo, srcset } from './data.js'
 const read = file => readFileSync(file, 'utf8')
 export const logo = read('src/brand/logo.svg')
 export const seal = read('src/brand/foca.svg')
-export const posterModo = read('src/brand/afiche-modo.svg')
-export const posterPlan = read('src/brand/afiche-plan.svg')
 const marks = {
+  minus:'<path d="M3 12h18"/>',
+  menu:'<path d="M2 6h20M2 12h20M2 18h20"/>',
+  bag:'<path d="M4 7h16l1 15H3L4 7Zm4 3V6a4 4 0 0 1 8 0v4"/>',
+  search:'<circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>',
   arrow: '<path d="M4 20 20 4M5 4h15v15"/>',
   next: '<path d="M2 12h20m-8-8 8 8-8 8"/>',
   back: '<path d="M22 12H2m8-8-8 8 8 8"/>',
@@ -27,68 +29,19 @@ export const flash = '<svg aria-hidden="true" viewBox="0 0 80 96" class="flash" 
 export const external = 'target="_blank" rel="noopener noreferrer"'
 
 export function sandwich(product, sizes, priority = 'high') {
-  return `<img width="1254" height="1254" class="food" fetchpriority="${priority}" sizes="${sizes}" srcset="${srcset(product.id)}" src="${photo(product.id,880)}" alt="Recreación del sándwich ${product.name} en pan de focaccia">`
+  return `<img width="1254" height="1254" class="food" ${priority==="low"?'loading="lazy"':""} fetchpriority="${priority}" sizes="${sizes}" srcset="${srcset(product.mainImage)}" src="${photo(product.mainImage,880)}" alt="Recreación del sándwich ${product.name} en pan de focaccia">`
 }
 export function sceneImage(scene, sizes, priority='high') {
-  return `<img class="${scene.id}" srcset="${srcset(scene.id,scene.sizes)}" sizes="${sizes}" src="${photo(scene.id,scene.sizes[1])}" width="900" height="1200" fetchpriority="${priority}" alt="${scene.alt}">`
+  return `<img class="${scene.id}" srcset="${srcset(scene.id,scene.sizes)}" sizes="${sizes}" src="${photo(scene.id,scene.sizes[1])}" width="900" height="1200" ${priority==="low"?'loading="lazy"':""} fetchpriority="${priority}" alt="${scene.alt}">`
 }
 export function order(label, product='', style='') {
   return `<a class="order btn btn--xl ${style}" href="${ask(product)}" ${external} aria-label="${label}${product?' · '+product:''} por WhatsApp">${icon('whatsapp')} ${label}</a>`
 }
-export function header(page) {
-  const brand = page==='index'
-    ? `<div role="img" aria-label="La Focca">${logo}</div>`
-    : `<a class="home" href="index.html" aria-label="La Focca · Volver a propuestas">${logo}</a>`
-  return `<header class="top nav nav-split"><div class="wrap">
-    <a class="skip-link" href="#top">Saltar al contenido</a>
-    <div class="brand">${brand}<span>Focaccería<br>&amp; Vermutería</span></div>
-    <nav aria-label="La Focca">
-      <a class="loc link-text" href="${venue.map}" ${external}>${icon('pin')} ${venue.city}</a>
-      <a class="insta btn" href="${venue.instagram}" ${external} aria-label="Instagram de La Focca">${icon('instagram')}</a>
-      ${page==='index'?'':`<a class="back btn" href="index.html">${icon('back')} Propuestas</a>`}
-    </nav>
-  </div></header>`
-}
 export function facts() {
   return `<div class="facts">
     <a class="link-text" href="${venue.map}" ${external} aria-label="Cómo llegar a ${venue.address}, ${venue.city}">${icon('pin')}<span>${venue.address} <span class="small-city">${venue.city}</span></span></a>
+    <small>Propuesta web no oficial</small>
     <span>${icon('clock')}${venue.hours}</span>
   </div>`
 }
 
-export function shell({id,title,body,after='',theme}) {
-  const description = 'La Focca, focaccería y vermutería en ' + venue.city + '. ' + venue.address + '. ' + venue.hours + '.'
-  return `<!doctype html>
-<html lang="es-AR" data-type="place" data-radius="soft" data-buttons="arrow" data-motion="live">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="robots" content="noindex, nofollow, noarchive">
-  <meta name="site-kind" content="other">
-  <meta name="page-type" content="place">
-  <meta name="page-kind" content="place">
-  <title>${title} · La Focca</title>
-  <meta name="description" content="${description}">
-  <meta name="theme-color" content="${theme}">
-  <meta property="og:title" content="${title} · La Focca">
-  <meta property="og:description" content="${description}">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/photos/amigos-1250.webp">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="assets/foca.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/motion/motion.css">
-  <link rel="stylesheet" href="assets/moments/picture-develops/moment.css">
-  <link rel="stylesheet" href="assets/shared.css">
-  <link rel="stylesheet" href="assets/${id}.css">
-  <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-  <script defer src="assets/interaction.js"></script>
-</head>
-<body class="page-${id}">
-  ${header(id)}
-  <main id="top" tabindex="-1">
-    <section class="hero" data-enter style="--h:1"><div class="wrap">${body}</div></section>
-  </main>
-  ${after}
-</body>
-</html>\n`
-}

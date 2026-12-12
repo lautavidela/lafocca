@@ -1,8 +1,5 @@
 @font-face{font-family:DM;src:url(fonts/dm-sans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
-@font-face{font-family:Lilita;src:url(fonts/lilita-one.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Dela;src:url(fonts/dela-gothic-one.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Anton;src:url(fonts/anton.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Barlow;src:url(fonts/barlow-condensed.woff2) format("woff2");font-weight:900;font-style:italic;font-display:swap}
 @font-face{font-family:Caveat;src:url(fonts/caveat.woff2) format("woff2");font-weight:700;font-display:swap}
 :root{
   --p-bg:#fff4d8; --p-surface:#f1e9d5; --p-ink:#061c82; --p-muted:#4662a1;

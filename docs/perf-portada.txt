@@ -1,0 +1,55 @@
+
+perf dist/index.html @ 1440px
+  PASS  host CPU load (before/after)               18/23 %        
+  WARN  total transfer                             2166.8 KiB     html 11.1K  css 20.6K  js 24.3K  font 104.6K  img 1993.3K  other 12.8K
+  PASS  requests                                   35             20 by load
+  WARN  images bytes                               1993.3 KiB     17 files
+  PASS  largest image                              307 KiB        photos/sesion-1800.webp
+  PASS  JS parsed                                  60.3 KiB       5 files, 24.3K gz
+  PASS  CSS                                        20.6 KiB       7 files
+  WARN  font families                              3              DM, Anton, Caveat
+  PASS  font files                                 3              104.6K
+  PASS  font bytes                                 104.6 KiB      
+  PASS  images without width+height                0              
+  PASS  below-fold images not lazy                 0              
+  WARN  oversized images (natural > 2.2x shown)    1              salitroso-880.webp 720px for 284
+  PASS  WebGL live at load                         0              
+  PASS  WebGL live at bottom                       0              
+  PASS  WebGL peak live                            0              0 contexts made in all
+  PASS  long tasks                                 2              runs 1, , max 108ms
+  PASS  blocking time                              73 ms          runs 1,  ms; at load 73ms
+  PASS  FCP (CPU, relative)                        216 ms         
+  PASS  LCP (CPU, relative)                        356 ms         img.food
+  PASS  layout shift                               0.000          at load 0.000
+  PASS  modules loaded, never mounted              0              
+  PASS  broken requests                            0              
+  PASS  page height                                12 screens     DOM 565 nodes
+
+perf dist/index.html @ 390px
+  PASS  host CPU load (before/after)               18/23 %        
+  PASS  total transfer                             840.3 KiB      html 11.1K  css 20.6K  js 24.3K  font 104.6K  img 668.5K  other 11.1K
+  PASS  requests                                   31             19 by load
+  PASS  images bytes                               668.5 KiB      14 files
+  PASS  largest image                              96.3 KiB       photos/cenital-600.webp
+  PASS  JS parsed                                  60.3 KiB       5 files, 24.3K gz
+  PASS  CSS                                        20.6 KiB       7 files
+  WARN  font families                              3              DM, Anton, Caveat
+  PASS  font files                                 3              104.6K
+  PASS  font bytes                                 104.6 KiB      
+  PASS  images without width+height                0              
+  PASS  below-fold images not lazy                 0              
+  WARN  oversized images (natural > 2.2x shown)    1              salitroso-480.webp 351px for 140
+  PASS  WebGL live at load                         0              
+  PASS  WebGL live at bottom                       0              
+  PASS  WebGL peak live                            0              0 contexts made in all
+  PASS  long tasks                                 1              runs 1, , max 117ms
+  PASS  blocking time                              67 ms          runs 1,  ms; at load 67ms
+  PASS  FCP (CPU, relative)                        184 ms         
+  PASS  LCP (CPU, relative)                        252 ms         img.food
+  PASS  layout shift                               0.000          at load 0.000
+  PASS  modules loaded, never mounted              0              
+  PASS  broken requests                            0              
+  PASS  page height                                11.7 screens   DOM 565 nodes
+
+SUMMARY dist/index.html: 0 FAIL, 6 WARN  -> WARN
+

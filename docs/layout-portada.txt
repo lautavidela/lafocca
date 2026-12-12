@@ -1,0 +1,66 @@
+
+1440x900  lines x 117 and 1323, nav 0px, one screen 900px
+  hero 900 tall; h1 159.192px/1.13, 3 lines, 1206x559 at 117,125; lead -; buttons 1 x 48; visual -
+  section section.hero.is-entered section.hero.is-entered "No es un sá y     0  h   900  content 767
+  section #la-focca section.scene.apricot "General Alvear, Mendoza Est y   900  h   900  content 768
+  section #focaccias section.scene.cream "Entre panes, todo mejor. 01S y  1800  h   900  content 738
+  section #capas section.scene.layers "La Boule, por dentro La magia e y  2700  h   900  content 680
+  section #abrir section.scene.apricot "Abrí el hambre. Desenvolvé el  y  3600  h   900  content 665
+  section #vermuteria section.scene.cream "Buena miga.Buen vermut. ¿Qu y  4500  h   900  content 762
+  section #modo section.is-live "Modo Focca. @lafocca_focacceria "     y  5400  h  2700  content 2700
+  section #como section.scene.cream "Donde quieras,como quieras. En e" y  8100  h   900  content 639
+  section #ubicacion section.scene.visit "Hoy pintaFocca. Av. Alvear E y  9000  h   900  content 747
+  no findings
+
+1024x768  lines x 46.1 and 977.9, nav 0px, one screen 768px
+  hero 768 tall; h1 123.001px/1.13, 3 lines, 932x432 at 46,126; lead -; buttons 1 x 48; visual -
+  section section.hero.is-entered section.hero.is-entered "No es un sá y     0  h   768  content 636
+  section #la-focca section.scene.apricot "General Alvear, Mendoza Est y   768  h   768  content 647
+  section #focaccias section.scene.cream "Entre panes, todo mejor. 01S y  1536  h   768  content 627
+  section #capas section.scene.layers "La Boule, por dentro La magia e y  2304  h   768  content 553
+  section #abrir section.scene.apricot "Abrí el hambre. Desenvolvé el  y  3072  h   768  content 530
+  section #vermuteria section.scene.cream "Buena miga.Buen vermut. ¿Qu y  3840  h   768  content 649
+  section #modo section.is-live "Modo Focca. @lafocca_focacceria "     y  4608  h  2304  content 2304
+  section #como section.scene.cream "Donde quieras,como quieras. En e" y  6912  h   768  content 618
+  section #ubicacion section.scene.visit "Hoy pintaFocca. Av. Alvear E y  7680  h   768  content 637
+  no findings
+
+820x1180  lines x 36.9 and 783.1, nav 0px, one screen 1180px
+  hero 1180 tall; h1 115.659px/1.07, 2 lines, 655x248 at 82,128; lead -; buttons 1 x 52; visual -
+  section section.hero.is-entered section.hero.is-entered "No es un sá y     0  h  1180  content 1031
+  section #la-focca section.scene.apricot "General Alvear, Mendoza Est y  1180  h  1180  content 969
+  section #focaccias section.scene.cream "Entre panes, todo mejor. 01S y  2360  h  1180  content 941
+  section #capas section.scene.layers "La Boule, por dentro La magia e y  3540  h  1180  content 945
+  section #abrir section.scene.apricot "Abrí el hambre. Desenvolvé el  y  4720  h  1180  content 911
+  section #vermuteria section.scene.cream "Buena miga.Buen vermut. ¿Qu y  5900  h  1180  content 957
+  section #modo section.is-live "Modo Focca. @lafocca_focacceria "     y  7080  h  3540  content 3540
+  section #como section.scene.cream "Donde quieras,como quieras. En e" y 10620  h  1180  content 926
+  section #ubicacion section.scene.visit "Hoy pintaFocca. Av. Alvear E y 11800  h  1180  content 926
+  no findings
+
+768x1024  lines x 34.6 and 733.4, nav 0px, one screen 1024px
+  hero 1024 tall; h1 108.326px/1.07, 2 lines, 614x232 at 77,95; lead -; buttons 1 x 52; visual -
+  section section.hero.is-entered section.hero.is-entered "No es un sá y     0  h  1024  content 911
+  section #la-focca section.scene.apricot "General Alvear, Mendoza Est y  1024  h  1024  content 890
+  section #focaccias section.scene.cream "Entre panes, todo mejor. 01S y  2048  h  1024  content 871
+  section #capas section.scene.layers "La Boule, por dentro La magia e y  3072  h  1024  content 898
+  section #abrir section.scene.apricot "Abrí el hambre. Desenvolvé el  y  4096  h  1024  content 889
+  section #vermuteria section.scene.cream "Buena miga.Buen vermut. ¿Qu y  5120  h  1024  content 891
+  section #modo section.is-live "Modo Focca. @lafocca_focacceria "     y  6144  h  3072  content 3072
+  section #como section.scene.cream "Donde quieras,como quieras. En e" y  9216  h  1049  content 926
+  section #ubicacion section.scene.visit "Hoy pintaFocca. Av. Alvear E y 10265  h  1024  content 864
+  no findings
+
+390x844  lines x 19.5 and 370.5, nav 0px, one screen 844px
+  hero 844 tall; h1 58.617px/1.07, 2 lines, 332x126 at 29,109; lead -; buttons 1 x 52; visual -
+  section section.hero.is-entered section.hero.is-entered "No es un sá y     0  h   844  content 717
+  section #la-focca section.scene.apricot "General Alvear, Mendoza Est y   844  h   844  content 635
+  section #focaccias section.scene.cream "Entre panes, todo mejor. 01S y  1688  h   844  content 660
+  section #capas section.scene.layers "La Boule, por dentro La magia e y  2532  h   844  content 610
+  section #abrir section.scene.apricot "Abrí el hambre. Desenvolvé el  y  3376  h   844  content 571
+  section #vermuteria section.scene.cream "Buena miga.Buen vermut. ¿Qu y  4220  h   844  content 643
+  section #modo section.is-live "Modo Focca. @lafocca_focacceria "     y  5064  h  2532  content 2532
+  section #como section.scene.cream "Donde quieras,como quieras. En e" y  7596  h   844  content 621
+  section #ubicacion section.scene.visit "Hoy pintaFocca. Av. Alvear E y  8440  h   844  content 634
+  no findings
+

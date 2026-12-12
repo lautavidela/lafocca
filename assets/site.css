@@ -1,0 +1,37 @@
+[hidden]{display:none!important}
+body:has(dialog[open]){overflow:hidden}
+@media(prefers-reduced-motion:no-preference){html:focus-within:has(a:active){scroll-behavior:smooth}}
+.inline,.round,.up{display:inline-flex;align-items:center;justify-content:center;gap:.6em;font-weight:850;min-height:44px}
+.inline:hover,.foot-links a:hover{text-decoration:underline;text-underline-offset:.25em}
+.round{width:46px;height:46px;border-radius:50%;border:1.5px solid}
+.round:hover{background:var(--ink);color:var(--bg)}
+.round:focus-visible{outline-color:var(--ink)}
+.btn,.round{transition:transform .25s var(--ease),background-color .2s,color .2s}
+.btn:active,.round:active{transform:scale(.965)}
+.btn--xl{display:inline-flex}
+.btn--xl .icon,.inline .icon{transition:translate .25s var(--ease)}
+.btn--xl:hover .icon:last-child,.inline:hover .icon:last-child{translate:3px}
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);margin:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#010932ae}
+dialog[open]{animation:show .35s var(--ease)}
+@keyframes show{from{opacity:.2;translate:0 32px}}
+dialog .dismiss{position:absolute;right:18px;top:18px;z-index:3}
+.apricot{--bg:var(--orange);--ink:var(--navy)}
+.cream{--bg:var(--paper);--ink:var(--blue)}
+.apricot,.cream{background:var(--bg);color:var(--ink)}
+.apricot .btn--xl:hover{background:var(--paper)}
+.frame{width:min(100% - var(--pad) * 2,1550px);margin-inline:auto}
+.tag,.hand{font-family:Caveat,cursive}
+.up .icon{rotate:-90deg}
+footer{--bg:var(--orange);--ink:var(--navy);background:var(--bg);color:var(--ink);padding:clamp(44px,6vw,110px) 0 26px;font-weight:750}
+.foot-links{display:flex;gap:36px;justify-content:space-between;align-items:flex-start;font-size:clamp(15px,1.28vw,22px)}
+.foot-links a{display:flex;gap:.5em;align-items:center;min-height:44px;width:fit-content}
+.foot-links .up{text-transform:uppercase;font-weight:950}
+.sign{display:flex;align-items:center;justify-content:space-between;margin:4vw 0}
+.sign .wordmark{width:76%;color:inherit}
+.sign .seal{width:22%}
+footer p{border-top:1px solid;padding-top:18px;font-size:14px}
+@media(max-width:800px){
+ .foot-links{display:grid;gap:14px}.sign{margin:32px 0}.foot-links a{justify-content:flex-start}
+ footer p{font-size:13px}
+}

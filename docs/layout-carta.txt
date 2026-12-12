@@ -1,0 +1,52 @@
+
+1440x900  lines x 64.8 and 1375.2, nav 0px, one screen 900px
+  hero 668 tall; h1 -; lead -; buttons -; visual -
+  section section.catalog section.catalog "SalitrosoJamón crudo, queso y   457  h   668  content 619
+  section section.bar section.bar "Vermutería y bebidas Consultá qu"   y  1126  h   494  content 374
+  screen-short     section.catalog section.catalog "SalitrosoJamón crudo, queso roqu": 668px tall; one screen under the nav is 900px
+  screen-short     section.bar section.bar "Vermutería y bebidas Consultá qu": 494px tall; one screen under the nav is 900px
+  screen-height    section.bar section.bar "Vermutería y bebidas Consultá qu": 494px, 0.55 screens; a section is exactly one or two (--h)
+  neighbour        section.bar section.bar "Vermutería y bebidas Consultá qu": framed, 285px of the footer shows
+  hero-fold        section.catalog section.catalog "SalitrosoJamón crudo, queso roqu": starts at y 457, not under the nav
+  hero-fold        section.catalog section.catalog "SalitrosoJamón crudo, queso roqu": ends at y 1126, past the fold (900): 0.74 screens tall
+
+1024x768  lines x 46.1 and 977.9, nav 0px, one screen 768px
+  hero 523 tall; h1 -; lead -; buttons -; visual -
+  section section.catalog section.catalog "SalitrosoJamón crudo, queso y   362  h   523  content 464
+  section section.bar section.bar "Vermutería y bebidas Consultá qu"   y   885  h   356  content 270
+  screen-short     section.catalog section.catalog "SalitrosoJamón crudo, queso roqu": 523px tall; one screen under the nav is 768px
+  screen-short     section.bar section.bar "Vermutería y bebidas Consultá qu": 356px tall; one screen under the nav is 768px
+  neighbour        section.bar section.bar "Vermutería y bebidas Consultá qu": framed, 293px of the footer shows
+  hero-fold        section.catalog section.catalog "SalitrosoJamón crudo, queso roqu": starts at y 362, not under the nav
+  hero-fold        section.catalog section.catalog "SalitrosoJamón crudo, queso roqu": ends at y 885, past the fold (768): 0.68 screens tall
+
+820x1180  lines x 36.9 and 783.1, nav 0px, one screen 1180px
+  hero 1139 tall; h1 -; lead -; buttons -; visual -
+  section section.catalog section.catalog "SalitrosoJamón crudo, queso y   427  h  1139  content 1113
+  section section.bar section.bar "Vermutería y bebidas Consultá qu"   y  1566  h   340  content 270
+  screen-short     section.catalog section.catalog "SalitrosoJamón crudo, queso roqu": 1139px tall; one screen under the nav is 1180px
+  screen-short     section.bar section.bar "Vermutería y bebidas Consultá qu": 340px tall; one screen under the nav is 1180px
+  neighbour        section.bar section.bar "Vermutería y bebidas Consultá qu": framed, 482px of the footer shows
+  hero-fold        section.catalog section.catalog "SalitrosoJamón crudo, queso roqu": starts at y 427, not under the nav
+  hero-fold        section.catalog section.catalog "SalitrosoJamón crudo, queso roqu": ends at y 1566, past the fold (1180): 0.97 screens tall
+
+768x1024  lines x 34.6 and 733.4, nav 0px, one screen 1024px
+  hero 1079 tall; h1 -; lead -; buttons -; visual -
+  section section.catalog section.catalog "SalitrosoJamón crudo, queso y   418  h  1079  content 1051
+  section section.bar section.bar "Vermutería y bebidas Consultá qu"   y  1497  h   335  content 270
+  screen-short     section.bar section.bar "Vermutería y bebidas Consultá qu": 335px tall; one screen under the nav is 1024px
+  neighbour        section.bar section.bar "Vermutería y bebidas Consultá qu": framed, 569px of the footer shows
+  hero-fold        section.catalog section.catalog "SalitrosoJamón crudo, queso roqu": starts at y 418, not under the nav
+  hero-fold        section.catalog section.catalog "SalitrosoJamón crudo, queso roqu": ends at y 1497, past the fold (1024): 1.05 screens tall
+
+390x844  lines x 19.5 and 370.5, nav 0px, one screen 844px
+  hero 820 tall; h1 -; lead -; buttons -; visual -
+  section section.catalog section.catalog "SalitrosoJamón crudo, queso y   367  h   820  content 782
+  section section.bar section.bar "Vermutería y bebidas Consultá qu"   y  1187  h   514  content 462
+  screen-short     section.catalog section.catalog "SalitrosoJamón crudo, queso roqu": 820px tall; one screen under the nav is 844px
+  screen-short     section.bar section.bar "Vermutería y bebidas Consultá qu": 514px tall; one screen under the nav is 844px
+  screen-height    section.bar section.bar "Vermutería y bebidas Consultá qu": 514px, 0.61 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills
+  neighbour        section.bar section.bar "Vermutería y bebidas Consultá qu": framed, 191px of the footer shows
+  hero-fold        section.catalog section.catalog "SalitrosoJamón crudo, queso roqu": starts at y 367, not under the nav
+  hero-fold        section.catalog section.catalog "SalitrosoJamón crudo, queso roqu": ends at y 1187, past the fold (844): 0.97 screens tall
+

@@ -1,0 +1,110 @@
+gate: checking index.html (place); this takes a few minutes on a CPU Chrome
+gate: rounds used up; 33 FAIL open
+  FAIL empty-visual     section#abrir > div.frame  [1440, 390]
+       the frame shows nothing here: 100% of it is one colour (#ff702e); its img is faded to nothing at rest
+       fix: make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame
+  FAIL placeholder      section#focaccias > div.frame > h2 "ENTRE PANES, TODO MEJOR."  [1440]
+       "TODO" is a placeholder left on the page
+       fix: write the real words: take the name or figure from the brief, or remove the claim; no bracketed placeholder ships
+  FAIL spill            figure#plato-salitroso > a.dish-link > img.food "img: Recreación del sándwich Salitroso e"  [1440, 390]
+       runs 22px past the top edge of the panel it sits on (figure#plato-salitroso > a.dish-link)
+       fix: keep the box inside the panel it starts on: shrink it, or grow the panel to hold it
+  FAIL spill            div.frame > a.unfold > span.hand > svg  [1440]
+       runs 38px past the right edge of the panel it sits on (a.unfold > span.parcel > span.paper > i:nth-of-type(1))
+       fix: keep the box inside the panel it starts on: shrink it, or grow the panel to hold it
+  FAIL spill            section#vermuteria > div.frame > div.glass > svg.rays  [1440]
+       runs 25px past the left edge of the panel it sits on (section#vermuteria > div.frame > div.glass > img)
+       fix: keep the box inside the panel it starts on: shrink it, or grow the panel to hold it
+  FAIL scroll-linked    section#vermuteria > div.frame > div.glass > img "img: Recreación de un vermut con naranja  [1440, 390]
+       moves with the scroll on a CSS scroll timeline (animation-timeline: view())
+       fix: remove the scroll-driven motion; motion lives inside a visual as a small loop
+  FAIL scroll-reveal    section#la-focca > div.frame > figure "General Alvear, Mendoza"  [1440, 390]
+       starts an animation (0.7 s) the moment it is scrolled into view (an IntersectionObserver)
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  FAIL scroll-reveal    section#vermuteria > div.frame > figure  [1440, 390]
+       starts an animation (0.7 s) the moment it is scrolled into view (an IntersectionObserver)
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  FAIL scroll-reveal    section#ubicacion > div.frame > figure  [1440, 390]
+       starts an animation (0.7 s) the moment it is scrolled into view (an IntersectionObserver)
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  FAIL no-visual        section#como "DONDE QUIERAS, COMO QUIERAS."  [1440]
+       pictures, effects and mocks cover 13% of this section; a feature section needs a visual (about 25% or more)
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL button-styles    (the page)  [1440, 390]
+       4 button styles on the page: pill, outline #fff4df x2 ("Menú"); pill, fill #ff702e x2 ("PEDÍ ESTA FOCCA"); pill, fill #0626a1 x2 ("VER SALITROSO EN LA CARTA"); pill, fill #fff4df x1 ("SEPARÁ LAS CAPAS")
+       fix: one primary and one secondary button: one shape, one height per size, one label size
+  FAIL copy-headings    section#capas > div.frame > div.stack-copy > h2 "LA MAGIA ESTÁ ENTRE LAS CAPAS."  [1440]
+       "LA MAGIA ESTÁ ENTRE LAS CAPAS." names no product, part, place or section (4 headings like it; at most one brand line per page) (and 3 more like it: "ABRÍ EL HAMBRE.", "BUENA MIGA. BUEN VERMUT.", "DONDE QUIERAS, COMO QUI
+       fix: name the thing in every heading: the product, a part, the place or a section noun
+  FAIL heading-scale    section#abrir > div.frame > h2 "ABRÍ EL HAMBRE."  [1440, 390]
+       an h2 at 161px, as large as the h1 (159.2px) or larger (and 1 more like it: "HOY PINTA FOCCA.")
+       fix: size headings by level: the h1 largest, one size per level, each level below the one above
+  FAIL heading-scale    section#ubicacion > div.frame > div.address > h2 "HOY PINTA FOCCA."  [1440]
+       h2 headings in 7 sizes, 112.8px ("ENTRE PANES, TODO MEJOR.") to 161.6px (x1.43)
+       fix: size headings by level: the h1 largest, one size per level, each level below the one above
+  FAIL visual-caption   section#la-focca > div.frame > figure > figcaption "General Alvear, Mendoza"  [1440]
+       a figcaption under the picture fachada-1066.webp: "General Alvear, Mendoza"; no caption or description under any image, render or visual (house rule)
+       fix: take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line
+  FAIL visual-caption   figure#plato-salitroso > figcaption "Jamón crudo, queso roquefort, rúcula fre"  [1440]
+       a figcaption under the picture salitroso-880.webp: "Jamón crudo, queso roquefort, rúcula fre..."; no caption or description under any image, render or visual (house rule)
+       fix: take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line
+  FAIL phone-number     div.frame > div.address > address > a:nth-of-type(2) "+54 9 2625 590073"  [1440]
+       a phone number in international format: "+54 9 2625 590073"; a visitor can dial it and reach a stranger (and 5 more like it: div.frame > div.foot-links > div:nth-of-type(2) > a:nth-of-type(2), div.wrap > div.campaign.her
+       fix: drop the number and its tel: link (a "Request a call" form may stand in), unless the brief gives the number
+  FAIL section-height   main#top  [1440]
+       the page is 12 screens long (10800px on a 900px screen): a place page runs 3 to 6 screens (over 7 FAIL) (SR-2)
+       fix: keep a place page at 3 to 6 screens: merge a short block into the section above, or cut a section
+  FAIL one-heading      section#focaccias > div.frame > h2 "Entre panes, todo mejor."  [1440]
+       headings of two sections show whole on one screen at 16 of 199 scroll positions (8%; at scroll 1100, 1150, 1200, 1250px), here with "General Alvear, Mendoza": at most 3% on a desktop (SR-5)
+       fix: make the sections one screen tall so their headings sit a screen apart and two never share one
+  FAIL container-edges  section#la-focca "General Alvear, Mendoza Esto esLa Focca."  [1440]
+       the content of section 2 runs 99px from the left and 117px from the right (read from its outermost blocks: no .wrap): the page's container starts at 117px; 99 and 117px are not one margin (one container, equal margins, 2
+       fix: use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone
+  FAIL container-edges  section#abrir "Abrí el hambre. Desenvolvé el menú Ir di"  [1440]
+       the content of section 5 runs 117px from the left and 107px from the right (read from its outermost blocks: no .wrap): 117 and 107px are not one margin (one container, equal margins, 2px either way) (SR-6)
+       fix: use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone
+  FAIL container-edges  footer "Volver arriba MenúLocal, takeaway y deli"  [1440]
+       a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+  FAIL container-edges  div.wrap > div.campaign.hero-text > div.showcase > button.seal-sticker "Brindá con la foca  [1440]
+       "Brindá con la foca" runs 1158-1356px, outside the container lines of section 1 at 117-1323px: full width is for background layers and grounds only (SR-6)
+       fix: keep it inside the container lines (.wrap): full width is for background layers and grounds only
+  FAIL container-edges  section#abrir > div.frame > a.unfold > span.hand "Desenvolvé el menú"  [1440]
+       1 text block starts on a left line at x 1030, 913px from the container's left: text starts on the container's left, or on one split line (x 630, 732, 835) (and 6 more like it: x 690, "Esto esLa Focca.", x 651) (SR-6)
+       fix: start the text on the container's left, or on the one split line every split shares
+  FAIL container-edges  section#abrir > div.frame > h2 "Abrí el hambre."  [1440]
+       "Abrí el hambre." is set centred across 952px, over half the 1216px container: text that wide is set left (SR-6)
+       fix: set the text left (text-align: start)
+  FAIL container-edges  section#la-focca > div.frame > figure > img.fachada "Amigos en las mesas frente al cartel   [1440]
+       a <img> over half the container wide runs 99-726px, not on the container's lines at 99-1323px (and 5 more like it: "La Focca", a.unfold > span.parcel > span.paper > i:nth-of-type(1), a.unfold > span.parcel > span.paper >
+       fix: run the picture or box from the container's left line to its right line, or put it in a row or a split
+  FAIL row-lines        div.wrap > div.campaign.hero-text > div.showcase > button.seal-sticker "Brindá con la foca  [1440]
+       "Brindá con la foca" ends at 1356px, past the container's right line at 1323px (SR-7)
+       fix: end it at the container's right line
+  FAIL split-pair       section#vermuteria > div.frame "Buena miga.Buen vermut. ¿Qué vas a tomar"  [1440]
+       the two columns of the split start 95px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (SR-8)
+       fix: top-align both columns of the split (align-items: start)
+  FAIL split-pair       section#ubicacion > div.frame "Hoy pintaFocca. Av. Alvear Este 116 · Ge"  [1440]
+       the two columns of the split start 45px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (SR-8)
+       fix: top-align both columns of the split (align-items: start)
+  FAIL spill            div.campaign.hero-text > div.showcase > button.seal-sticker > svg.seal  [390]
+       runs 20px past the right edge of the panel it sits on (div.showcase > div.float > div.develop.mo-pd > img.food)
+       fix: keep the box inside the panel it starts on: shrink it, or grow the panel to hold it
+  FAIL button-styles    div.wrap > div.campaign.hero-text > div.choice > a.order.btn "PEDÍ ESTA FOCCA"  [390]
+       one button style (pill, fill #ff702e) with labels in 2 sizes: 12, 16px ("PEDÍ ESTA FOCCA", "PEDÍ TU FOCCA")
+       fix: one primary and one secondary button: one shape, one height per size, one label size
+  FAIL heading-scale    section#la-focca > div.frame > div > h2 "ESTO ES LA FOCCA."  [390]
+       an h2 at 73.7px, as large as the h1 (58.6px) or larger (and 2 more like it: "ABRÍ EL HAMBRE.", "HOY PINTA FOCCA.")
+       fix: size headings by level: the h1 largest, one size per level, each level below the one above
+  FAIL tilt             div.wrap > div.campaign.hero-text > div.showcase > button.seal-sticker  [390]
+       rotated 7.0° (and 2 more like it: div.glass, span.way-art)
+       fix: set it straight
+  WAIVED gaming-suspect assets/interaction.js: the kit's motion.js shot() test, ported unchanged
+  WAIVED tilt div.wrap > div.campaign.hero-text > div.showcase > div.float: El pedido indica composiciones dinámicas, inclinaciones y rotaciones suaves en el producto. El sándwich es el motivo del afiche.
+  WAIVED tilt div.wrap > div.campaign.hero-text > div.showcase > svg.rays: Son trazos de énfasis dibujados en SVG, orientados hacia la comida.
+  WAIVED street-number section#la-focca > div.frame > div "Av. Alvear Este 116": El titular del proyecto facilitó Avenida Alvear Este 116 en los datos del local.
+  waiver ignored (matches no open finding): phone-number "div.foot-links > div:nth-of-type(2) > a:nth-of-type(2)"
+  36 WARN (not blocking), first: flush section#modo > div.frame.mo-ph > div.mo-; caption figure#plato-salitroso > figcaption > p ; spill section#vermuteria > div.frame > div.gla; cut-text section#focaccias > div.frame > div.flav; pinned section#modo > div.frame.mo-ph "MODO FOC
+Stop fixing: put these open FAILs and the waivers in your report, then finish.
+GATE: OPEN 33 (rounds used up)
+

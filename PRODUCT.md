@@ -2,10 +2,10 @@
 # La Focca
 
 ## Plataforma y alcance
-Exploración web local para La Focca Focaccería y Vermutería, de General Alvear, Mendoza. Una pantalla de comparación y tres portadas navegables. HTML estático, CSS, SVG, JavaScript y recursos locales. Sin publicar ni indexar.
+Exploración web local para La Focca Focaccería y Vermutería, de General Alvear, Mendoza. Sitio de nueve secciones a partir de la primera portada aprobada y carta digital independiente. HTML estático, CSS, SVG, JavaScript y recursos locales. Sin publicar ni indexar.
 
 ## Usuarios y propósito
-El dueño del local y quien dirige el proyecto necesitan comparar tres direcciones visuales en celular y escritorio. Las portadas permiten que una persona que esté buscando dónde comer se ubique, conozca la propuesta, vaya al local o inicie una consulta por WhatsApp. El vermut se presenta a un público adulto.
+Quien visita el sitio puede descubrir el local, decidir qué comer y armar una consulta editable en WhatsApp. El propietario puede recorrer la experiencia completa en una demostración privada. El vermut se presenta a un público adulto.
 
 ## Información aportada
 Av. Alvear Este 116. Todos los días de 19:00 a 01:00 del día siguiente. Consumo en el local, takeaway y delivery. Los destinos oficiales están centralizados en `src/data.js`. Los nombres confirmados son Salitroso, Boule, KM 0 y Atuel. Quedan sin confirmar la receta del Atuel, la identidad del cuarto renglón del menú, los precios actuales y el detalle de bebidas.

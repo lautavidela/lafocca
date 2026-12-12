@@ -1,32 +1,38 @@
 export const venue = {
+  brand:'La Focca', phone:'+54 9 2625 590073', currency:'ARS',
   address: 'Av. Alvear Este 116',
-  city: 'General Alvear, Mendoza',
+  city: 'General Alvear, Mendoza', country: 'Argentina',
   hours: 'Todos los días de 19:00 a 01:00',
   instagram: 'https://www.instagram.com/lafocca_focacceria/',
   map: 'https://maps.app.goo.gl/kyZqkwL1DnrDRZ5A8',
   whatsapp: 'https://wa.me/5492625590073'
 }
 
-export function ask(name) {
-  const message = name
-    ? '¡Hola, La Focca! Quería consultar por el sándwich ' + name + '.'
-    : '¡Hola, La Focca! Quería consultar por las focaccias y hacer un pedido.'
-  return venue.whatsapp + '?text=' + encodeURIComponent(message)
+
+export const methods = {local:'En el local', takeaway:'Takeaway', delivery:'Delivery'}
+export const categories = {todos:'Todos',focaccias:'Focaccias',bebidas:'Vermutería y bebidas'}
+export const confirmation = 'La disponibilidad, el importe final y las condiciones del pedido se confirman por WhatsApp.'
+export const whatsapp = text => venue.whatsapp + '?text=' + encodeURIComponent(text)
+export const ask = name => whatsapp('¡Hola, '+venue.brand+'! Quería consultar por ' + (name ? 'el sándwich ' + name : 'las focaccias y hacer un pedido') + '.')
+export const delivery = whatsapp('¡Hola, '+venue.brand+'! ¿Me cuentan las condiciones para pedir por delivery?')
+export const drinks = whatsapp('¡Hola, '+venue.brand+'! ¿Qué vermuts y bebidas tienen hoy y cuánto salen?')
+
+function focaccia(id, name, order, observedPrice, fillings) {
+  const ingredients=fillings.length ? ['Pan de focaccia', ...fillings] : []
+  const detail=fillings.length ? fillings.slice(0,-1).join(', ')+' y '+fillings.at(-1)+'.' : 'Consultanos por WhatsApp para conocer los ingredientes y el precio.'
+  return {id,slug:id,name,order,category:'focaccias',ingredients,detail,mainImage:id,additionalImages:[],
+    imageOrigin:'Recreación a partir de la foto original',observedPrice,confirmedPrice:null,
+    priceStatus:observedPrice===null?'unknown':'observed',updatedAt:null,available:null,published:true}
 }
-
 export const products = [
-  { id: 'salitroso', name: 'Salitroso', detail: 'Jamón crudo, roquefort, rúcula fresca y mayonesa de ajos asados.' },
-  { id: 'boule', name: 'Boule', detail: 'Mortadela, crema de ricota batida, pesto de pistacho, miel y ralladura de limón.' },
-  { id: 'km0', name: 'KM 0', detail: 'Jamón cocido, mozzarella y manteca con orégano, pimentón y ralladura de limón.' },
-  { id: 'atuel', name: 'Atuel', detail: '' }
-]
-
-export const scenes = [
-  {id:'amigos', alt:'Dos personas comparten focaccias en una mesa naranja de la vereda', sizes:[720,1250,1800]},
-  {id:'fachada', alt:'Amigos en las mesas frente al cartel de La Focca', sizes:[600,1066]},
-  {id:'cenital', alt:'Una ronda de focaccias y vasos con hielo y naranja', sizes:[600,1066]},
-  {id:'sesion', alt:'El equipo muestra cuatro focaccias frente al local en una sesión de fotos', sizes:[720,1250,1800]}
-]
-
+  focaccia('salitroso','Salitroso',1,14800,['Jamón crudo','queso roquefort','rúcula fresca','mayonesa de ajos asados']),
+  focaccia('boule','Boule',2,10000,['Mortadela','crema de ricota batida','pesto de pistacho','hilo de miel','ralladura de limón']),
+  focaccia('km0','KM 0',3,10000,['Jamón cocido','mozzarella','manteca aromatizada con orégano, pimentón y ralladura de limón']),
+  focaccia('atuel','Atuel',4,null,[])
+].filter(p=>p.published).sort((a,b)=>a.order-b.order)
+export const byId = id=>products.find(p=>p.id===id)
+export const priceOf = p=>p.priceStatus==='confirmed' ? p.confirmedPrice : p.observedPrice
+export const money = number=>'$'+number.toLocaleString('es-AR')
+export const priceLabel = p=>priceOf(p)==null?'Consultá el precio':money(priceOf(p))+(p.priceStatus==='confirmed'?'':' de referencia')
 export const photo = (id, width) => 'assets/photos/' + id + '-' + width + '.webp'
 export const srcset = (id, sizes = [480,880,1254]) => sizes.map(w => photo(id, w) + ' ' + w + 'w').join(', ')

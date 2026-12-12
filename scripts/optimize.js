@@ -33,8 +33,24 @@ for (const [item, sizes] of Object.entries(formats)) {
   }
 }
 
+const layers = [[149,400],[465,647],[693,962],[1017,1162],[1231,1415]]
+for(const [index,[top,end]] of layers.entries()){
+  for (const width of [300,480,720,1024]) {
+    await sharp('generados/capas.png').extract({left:0,top,width:1024,height:end-top})
+      .resize(width).withXmp(provenance('generados/capas.png',prompts.capas))
+      .webp({quality:90}).toFile('assets/photos/capa-'+index+(width===1024?'':'-'+width)+'.webp')
+  }
+}
+for(const name of ['vaso','papel']){
+  const file='generados/'+name+'.png'
+  const max=name==='vaso'?1166:1597
+  for(const width of [240,400,600,840,max]){
+    const path='assets/photos/'+name+(width===max?'':'-'+width)+'.webp'
+    await sharp(file).resize(width).withXmp(provenance(file,prompts[name])).webp({quality:89}).toFile(path)
+  }
+}
 const faces = [
-  ['anton'], ['lilita-one'], ['dela-gothic-one'], ['barlow-condensed','900','italic'],
+  ['anton'],
   ['caveat','700'], ['dm-sans','wght']
 ]
 await mkdir('assets/fonts',{recursive:true})
