@@ -1,0 +1,23 @@
+{
+  "name": "la-focca",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets": "node scripts/optimize.js",
+    "build": "node scripts/build.js",
+    "dev": "node scripts/serve.js",
+    "test": "node scripts/check.js"
+  },
+  "devDependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource/anton": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/caveat": "^5.3.1",
+    "@fontsource/dela-gothic-one": "^5.3.1",
+    "@fontsource/lilita-one": "^5.3.1",
+    "esbuild": "^0.25.12",
+    "playwright-core": "^1.56.1",
+    "sharp": "^0.34.5",
+    "simple-icons": "^13.21.0"
+  }
+}

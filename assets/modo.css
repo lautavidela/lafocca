@@ -1,0 +1,71 @@
+.page-modo{--bg:var(--orange);--ink:#061971;--fur:var(--bg)}
+.hero{overflow:clip}
+.hero>.wrap{align-items:center}
+.chill{position:relative;width:min(100%,126svh);container-type:inline-size;margin:auto;isolation:isolate}
+h1{font:400 188px/1 Lilita,sans-serif;letter-spacing:-5px;position:relative;margin:-3% 0 -11%;z-index:-1}
+h1 svg{overflow:visible;fill:currentColor;width:100%}
+.cheers{width:62%;margin:auto;position:relative}
+.friend{display:block;width:62%;position:relative;z-index:1;outline-offset:10px;border-radius:50%;transform:translate(var(--dx,0px),var(--dy,0px));transition:transform .4s var(--ease)}
+.friend .seal{rotate:-3deg;transition:rotate .48s var(--ease)}
+.lunch{position:absolute;bottom:-1%;right:-8%;width:49%;rotate:7deg;filter:drop-shadow(.5cqi 1.3cqi .9cqi #88320366);transition:translate .55s var(--ease),rotate .6s var(--ease);z-index:2}
+.lunch>div{aspect-ratio:1}
+.chill:has(.friend:hover) .lunch,.hero:has(.activate:hover) .lunch{rotate:10deg;translate:0 -2%}
+.cheers .flash{position:absolute;width:8%;top:28%;left:-13%;color:var(--paper);rotate:-11deg}
+.cheers .flash:nth-of-type(2){left:95%;top:12%;width:6%}
+.cheers .flash:nth-of-type(3){left:111%;top:75%;width:7%;rotate:10deg}
+.slogan{width:18%;position:absolute;left:-1%;bottom:8%;font:700 3.55cqi/.92 Caveat,cursive;rotate:-10deg;text-align:center}
+.slogan .brush{width:79%;margin:4% auto 0;color:var(--paper)}
+.mode-cta{display:flex;gap:1vw;margin:2.2svh auto 0}
+.mode-cta .btn{color:var(--paper)}
+.mode-cta .activate:hover{background:var(--paper);color:var(--ink)}
+.mode-cta .secondary{color:var(--ink)}
+.mode-cta .secondary:hover{color:var(--paper)}
+.facts{width:100%;margin-top:auto;justify-content:space-between}
+.facts>*{color:var(--ink)}
+@media(prefers-reduced-motion:no-preference){
+ .lunch{animation:drop-in .94s var(--ease)}
+ .flash{animation:pop .48s .55s var(--ease) both}
+ .friend .seal{animation:recline .85s var(--ease)}
+ .hero:has(.activate:is(:hover,:focus-visible)) .shades,.friend:is(:focus-visible,:hover) .shades{translate:0 -10px}
+ .friend:hover .seal{rotate:0deg}
+ @keyframes drop-in{from{translate:50% -10%;scale:.6;rotate:-10deg}}
+ @keyframes recline{from{translate:-15% 0;rotate:-16deg}}
+ @keyframes pop{from{scale:0}}
+ dialog[open]{animation:unfold .33s var(--ease)}
+ @keyframes unfold{from{clip-path:inset(8% 6% round 24px);translate:0 18px;opacity:.4}}
+}
+dialog{padding:0;max-width:min(540px,92vw);width:100%;max-height:90svh;border:0;border-radius:18px;color:var(--ink);background:var(--paper);overscroll-behavior:contain}
+dialog::backdrop{background:#021559ab}
+body:has(dialog[open]){overflow:hidden}
+.sheet{padding:clamp(17px,4vw,32px)}
+.dismiss{position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%}
+.dismiss:hover,.dish:hover{background:#ffdfae}
+h2{font:400 clamp(28px,7vw,46px)/1 Lilita,sans-serif;letter-spacing:-.03em}
+.sheet p{margin:6px 0 20px;font-size:15px}
+.dish{min-height:90px;display:grid;align-items:center;gap:14px;grid-template-columns:18% 1fr auto;padding:14px 4px;border-top:1px solid #1420614a;transition:background .2s}
+.dish img{max-width:100%;height:auto}
+.dish .icon{width:26px;height:26px}
+.dish h3{font:400 24px/1.1 Lilita,sans-serif}
+.dish span{display:block;margin-top:5px;font-size:14px;line-height:1.25}
+@media(max-width:840px),(max-aspect-ratio:1/1){
+ .chill{width:min(100%,64svh);display:flex;align-items:center;flex-direction:column}
+ h1{width:108%;margin:0 0 -6%}
+ .cheers{width:90%}
+ .friend{width:77%}
+ .lunch{width:53%;right:-3%;bottom:-5%}
+ .slogan{width:auto;display:flex;gap:.22em;position:relative;left:auto;bottom:auto;margin-top:7.5%;font-size:8cqi;rotate:-4deg}
+ .slogan br{display:none}
+ .slogan .brush{position:absolute;width:42%;right:2%;top:78%}
+ .cheers .flash{top:0;left:62%}
+ .cheers .flash:nth-of-type(2){top:24%;left:85%;width:10%}
+ .cheers .flash:nth-of-type(3){top:87%;left:-2%;width:6%}
+ .mode-cta{margin-top:5svh;gap:12px}
+ .facts{justify-content:center}
+}
+@media(max-width:700px){
+ .chill{width:min(100%,53svh)}
+ .mode-cta{flex-direction:column;width:min(100%,420px);gap:10px}
+ .facts{padding-top:2svh}
+ .dish{gap:10px}.dish span{font-size:13px}
+}
+@media(max-width:370px){.sheet p{font-size:13px}.dish .icon{width:21px}}

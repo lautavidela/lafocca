@@ -1,0 +1,75 @@
+.page-plan{--ink:#072997}
+.hero{overflow:clip}
+.spread{width:min(100%,155svh);margin:auto;display:grid;grid-template-columns:52% 48%;grid-template-rows:.7fr auto 1.3fr;container-type:inline-size;position:relative;min-height:min(53vw,82svh)}
+.headline{grid-row:2;position:relative;z-index:2;pointer-events:none;align-self:end}
+h1{font:italic 900 11.1cqi/.87 Barlow,sans-serif;letter-spacing:-.04em;text-transform:uppercase;rotate:-5deg;margin:-12% 0 0 -.5%;width:max-content}
+h1 span{display:block;position:relative}
+h1 span+span{color:#df4a0d}
+.brush{position:absolute;width:60%;right:3%;top:99%;rotate:1deg}
+.visit{grid-row:3;margin-top:6cqi;position:relative;align-self:start;z-index:2}
+.facts{align-items:flex-start;flex-direction:column;gap:0;line-height:1.2;padding:0;font-size:clamp(15px,1.39cqi,25px);margin:0;min-height:0}
+.facts a{font-weight:900;text-transform:uppercase}
+.facts>span{min-height:1.8em}
+.small-city{display:none}
+.visit-cta{display:flex;gap:1cqi;margin-top:2.5cqi}
+.visit-cta .btn{font-size:clamp(14px,1.16cqi,23px);padding-inline:1.35em}
+.collage{position:relative;grid-column:2;grid-row:1/4;align-self:center;height:49.5cqi;margin-bottom:4%;isolation:isolate}
+.snapshot{position:absolute;padding:.72cqi;background:#fffaf2;box-shadow:1.1cqi 1.6cqi 2.2cqi #48160432;transform:translate(var(--dx,0px),var(--dy,0px));transition:transform .65s var(--ease)}
+.snapshot img,.snapshot>div{width:100%;height:100%;object-fit:cover}
+.main-photo{width:90%;height:95%;top:1%;right:0;rotate:5deg}
+.main-photo .amigos{object-position:50% 63%}
+.detail-photo{width:48%;height:52%;bottom:-4%;left:-3%;rotate:-10deg;transform:translate(calc(-1 * var(--dx,0px)),calc(-1 * var(--dy,0px)))}
+.detail-photo .fachada{object-position:50% 88%}
+.sticker{display:grid;place-items:center;position:absolute;width:25%;aspect-ratio:1;top:-2%;left:3%;background:var(--orange);border:solid .42cqi #fffaf2;border-radius:50%;rotate:-13deg;box-shadow:.2cqi .4cqi .7cqi #331b092b}
+.sticker svg{width:81%}
+.swap{position:absolute;bottom:-5%;right:2%;background:var(--blue);padding:0 1.2em;min-height:clamp(48px,4.25cqi,72px);border-radius:50px;color:var(--paper);font:700 clamp(23px,2.03cqi,38px)/1 Caveat,cursive;gap:.55em}
+.swap .icon{width:.9em;height:.9em;transition:rotate .42s var(--ease)}
+.swap:is(:hover,:focus-visible) .icon{rotate:140deg}
+.swap:focus-visible{outline-color:var(--orange)}
+@media(prefers-reduced-motion:no-preference){
+ .main-photo{animation:expose .85s var(--ease)}
+ .detail-photo{animation:slide .95s .14s var(--ease) both}
+ .sticker{animation:stick .47s .43s var(--ease) both}
+ @keyframes expose{from{clip-path:inset(0 0 80% 0)}to{clip-path:inset(0)}}
+ @keyframes slide{from{translate:-25% 25%;opacity:0;rotate:-21deg}}
+ @keyframes stick{from{scale:1.5;opacity:0}}
+}
+@media(min-width:841px) and (max-width:1020px){.visit-cta .btn{padding-inline:1em;font-size:13px}}
+@media(max-width:840px),(max-aspect-ratio:1/1){
+ .spread{display:flex;flex-direction:column;align-items:center;gap:0;min-height:0;width:min(100%,70svh)}
+ .headline{align-self:center;margin:4% 0 0;width:100%}
+ h1{margin:0 auto;font-size:19cqi}
+ .collage{width:90%;height:min(81cqi,39svh);margin:2.4svh 0 3.8svh}
+ .main-photo{width:76%;height:100%;right:0}
+ .main-photo .amigos{object-position:50% 71%}
+ .detail-photo{left:-2%;width:46%;height:63%;bottom:1%}
+ .snapshot{padding:1.3cqi}
+ .sticker{width:22%;left:5%;top:12%;border-width:.8cqi}
+ .swap{bottom:-7%;right:0;font-size:22px;min-height:44px;padding:0 .85em}
+ .visit{margin-top:0;width:100%}
+ .facts{align-items:center;font-size:15px}
+ .facts a{min-height:44px}
+ .visit-cta{gap:10px;justify-content:center;margin:2.2svh 0 3svh}
+ .visit-cta .btn{font-size:15px}
+}
+@media(max-width:900px){.small-city::before{content:none}.small-city{display:block;font-size:.87em;text-transform:none;font-weight:650}.facts a{gap:.65em}}
+@media(max-width:600px){
+ .visit-cta{flex-direction:column;margin:1.7svh 0 max(18px,env(safe-area-inset-bottom))}
+ .visit-cta .btn{min-height:48px;font-size:14px}
+ .spread{width:min(100%,47svh)}
+ .facts{font-size:14px}
+ .facts a{min-height:48px}
+ .small-city{font-size:13px}
+}
+@media(max-height:690px) and (max-width:600px){
+ .spread{width:44svh;max-width:100%}
+ .visit-cta{gap:7px;margin-bottom:12px}
+ .headline{margin-top:2%}
+}
+@media(min-width:841px) and (max-height:550px){
+ .spread{width:100%;min-height:0;padding-block:12px 24px}
+ .headline{grid-row:1/3;align-self:center}
+ h1{margin:0}
+ .visit{margin-top:3cqi}
+ .visit-cta{flex-wrap:wrap}
+}

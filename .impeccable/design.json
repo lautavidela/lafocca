@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T16:06:41.312Z",
+  "title": "Sistema de diseño de La Focca",
+  "extensions": {
+    "colorMeta": {
+      "blue": {
+        "role": "primary",
+        "displayName": "Azul de fachada",
+        "tonalRamp": [
+          "oklch(15% 0.0393 264.6)",
+          "oklch(26% 0.0963 264.6)",
+          "oklch(38% 0.1612 264.6)",
+          "oklch(49% 0.1965 264.6)",
+          "oklch(61% 0.1789 264.6)",
+          "oklch(72% 0.1376 264.6)",
+          "oklch(84% 0.0845 264.6)",
+          "oklch(95% 0.0236 264.6)"
+        ]
+      },
+      "ink-index": {
+        "role": "primary",
+        "displayName": "Azul del índice",
+        "tonalRamp": [
+          "oklch(15% 0.0353 264.7)",
+          "oklch(26% 0.0866 264.7)",
+          "oklch(38% 0.1449 264.7)",
+          "oklch(49% 0.1767 264.7)",
+          "oklch(61% 0.1608 264.7)",
+          "oklch(72% 0.1237 264.7)",
+          "oklch(84% 0.0760 264.7)",
+          "oklch(95% 0.0212 264.7)"
+        ]
+      },
+      "p-ink": {
+        "role": "primary",
+        "displayName": "Azul de la miniatura",
+        "tonalRamp": [
+          "oklch(15% 0.0337 265.2)",
+          "oklch(26% 0.0826 265.2)",
+          "oklch(38% 0.1382 265.2)",
+          "oklch(49% 0.1685 265.2)",
+          "oklch(61% 0.1533 265.2)",
+          "oklch(72% 0.1179 265.2)",
+          "oklch(84% 0.0724 265.2)",
+          "oklch(95% 0.0202 265.2)"
+        ]
+      },
+      "ink-modo": {
+        "role": "primary",
+        "displayName": "Azul de la foca",
+        "tonalRamp": [
+          "oklch(15% 0.0300 265.5)",
+          "oklch(26% 0.0735 265.5)",
+          "oklch(38% 0.1229 265.5)",
+          "oklch(49% 0.1499 265.5)",
+          "oklch(61% 0.1364 265.5)",
+          "oklch(72% 0.1049 265.5)",
+          "oklch(84% 0.0645 265.5)",
+          "oklch(95% 0.0180 265.5)"
+        ]
+      },
+      "ink-plan": {
+        "role": "primary",
+        "displayName": "Azul de las postales",
+        "tonalRamp": [
+          "oklch(15% 0.0362 264.4)",
+          "oklch(26% 0.0887 264.4)",
+          "oklch(38% 0.1484 264.4)",
+          "oklch(49% 0.1809 264.4)",
+          "oklch(61% 0.1647 264.4)",
+          "oklch(72% 0.1267 264.4)",
+          "oklch(84% 0.0778 264.4)",
+          "oklch(95% 0.0217 264.4)"
+        ]
+      },
+      "ink-order": {
+        "role": "primary",
+        "displayName": "Azul del pedido",
+        "tonalRamp": [
+          "oklch(15% 0.0217 264.5)",
+          "oklch(26% 0.0532 264.5)",
+          "oklch(38% 0.0890 264.5)",
+          "oklch(49% 0.1086 264.5)",
+          "oklch(61% 0.0988 264.5)",
+          "oklch(72% 0.0760 264.5)",
+          "oklch(84% 0.0467 264.5)",
+          "oklch(95% 0.0130 264.5)"
+        ]
+      },
+      "navy": {
+        "role": "primary",
+        "displayName": "Azul marino",
+        "tonalRamp": [
+          "oklch(15% 0.0284 265.4)",
+          "oklch(26% 0.0696 265.4)",
+          "oklch(38% 0.1164 265.4)",
+          "oklch(49% 0.1420 265.4)",
+          "oklch(61% 0.1292 265.4)",
+          "oklch(72% 0.0994 265.4)",
+          "oklch(84% 0.0611 265.4)",
+          "oklch(95% 0.0170 265.4)"
+        ]
+      },
+      "orange": {
+        "role": "secondary",
+        "displayName": "Naranja de las mesas",
+        "tonalRamp": [
+          "oklch(15% 0.0380 42.3)",
+          "oklch(26% 0.0932 42.3)",
+          "oklch(38% 0.1559 42.3)",
+          "oklch(49% 0.1901 42.3)",
+          "oklch(61% 0.1730 42.3)",
+          "oklch(72% 0.1331 42.3)",
+          "oklch(84% 0.0818 42.3)",
+          "oklch(95% 0.0228 42.3)"
+        ]
+      },
+      "orange-plan": {
+        "role": "secondary",
+        "displayName": "Naranja tostado",
+        "tonalRamp": [
+          "oklch(15% 0.0390 38.1)",
+          "oklch(26% 0.0955 38.1)",
+          "oklch(38% 0.1598 38.1)",
+          "oklch(49% 0.1949 38.1)",
+          "oklch(61% 0.1773 38.1)",
+          "oklch(72% 0.1364 38.1)",
+          "oklch(84% 0.0838 38.1)",
+          "oklch(95% 0.0234 38.1)"
+        ]
+      },
+      "p-accent": {
+        "role": "secondary",
+        "displayName": "Naranja de los rayos",
+        "tonalRamp": [
+          "oklch(15% 0.0370 42.3)",
+          "oklch(26% 0.0908 42.3)",
+          "oklch(38% 0.1519 42.3)",
+          "oklch(49% 0.1852 42.3)",
+          "oklch(61% 0.1686 42.3)",
+          "oklch(72% 0.1297 42.3)",
+          "oklch(84% 0.0797 42.3)",
+          "oklch(95% 0.0222 42.3)"
+        ]
+      },
+      "menu-hover": {
+        "role": "secondary",
+        "displayName": "Durazno",
+        "tonalRamp": [
+          "oklch(15% 0.0145 78.2)",
+          "oklch(26% 0.0355 78.2)",
+          "oklch(38% 0.0594 78.2)",
+          "oklch(49% 0.0724 78.2)",
+          "oklch(61% 0.0659 78.2)",
+          "oklch(72% 0.0507 78.2)",
+          "oklch(84% 0.0311 78.2)",
+          "oklch(95% 0.0087 78.2)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Crema de la carta",
+        "tonalRamp": [
+          "oklch(15% 0.0060 83.6)",
+          "oklch(26% 0.0147 83.6)",
+          "oklch(38% 0.0246 83.6)",
+          "oklch(49% 0.0300 83.6)",
+          "oklch(61% 0.0273 83.6)",
+          "oklch(72% 0.0210 83.6)",
+          "oklch(84% 0.0129 83.6)",
+          "oklch(95% 0.0036 83.6)"
+        ]
+      },
+      "photo-paper": {
+        "role": "neutral",
+        "displayName": "Blanco de la foto",
+        "tonalRamp": [
+          "oklch(15% 0.0024 79.8)",
+          "oklch(26% 0.0058 79.8)",
+          "oklch(38% 0.0097 79.8)",
+          "oklch(49% 0.0118 79.8)",
+          "oklch(61% 0.0108 79.8)",
+          "oklch(72% 0.0083 79.8)",
+          "oklch(84% 0.0051 79.8)",
+          "oklch(95% 0.0014 79.8)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display-index": {
+        "displayName": "Dela Gothic One",
+        "purpose": "Título del comparador."
+      },
+      "display-sandwich": {
+        "displayName": "Anton",
+        "purpose": "Título de producto en mayúsculas."
+      },
+      "display-modo": {
+        "displayName": "Lilita One",
+        "purpose": "Texto en arco en el SVG de Modo Focca."
+      },
+      "display-plan": {
+        "displayName": "Barlow Condensed Black Italic",
+        "purpose": "Dos líneas inclinadas junto a las fotos."
+      },
+      "headline": {
+        "displayName": "Lilita One",
+        "purpose": "Título de la carta."
+      },
+      "title": {
+        "displayName": "Lilita One",
+        "purpose": "Nombre de cada focca en la carta."
+      },
+      "body": {
+        "displayName": "DM Sans",
+        "purpose": "Texto base."
+      },
+      "nav": {
+        "displayName": "DM Sans",
+        "purpose": "Navegación de escritorio."
+      },
+      "label": {
+        "displayName": "DM Sans",
+        "purpose": "Acciones en mayúsculas."
+      },
+      "choice": {
+        "displayName": "DM Sans",
+        "purpose": "Opciones del selector."
+      },
+      "annotation": {
+        "displayName": "Caveat",
+        "purpose": "Nombre manuscrito de la focca."
+      },
+      "swap": {
+        "displayName": "Caveat",
+        "purpose": "Cambio de postal."
+      },
+      "label-plan": {
+        "displayName": "DM Sans",
+        "purpose": "Acciones junto a las postales."
+      },
+      "label-order": {
+        "displayName": "DM Sans",
+        "purpose": "Consulta por la focca elegida."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sandwich",
+        "value": "1cqi 2.1cqi 1.4cqi #0009456b",
+        "purpose": "Sombra del recorte sobre fondo azul."
+      },
+      {
+        "name": "boule",
+        "value": ".5cqi 1.3cqi .9cqi #88320366",
+        "purpose": "Sombra del recorte junto a la mascota."
+      },
+      {
+        "name": "postal",
+        "value": "1.1cqi 1.6cqi 2.2cqi #48160432",
+        "purpose": "Borde del papel sobre el fondo crema."
+      },
+      {
+        "name": "sticker",
+        "value": ".2cqi .4cqi .7cqi #331b092b",
+        "purpose": "Calcomanía redonda sobre las fotos."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.19,1,.22,1)",
+        "purpose": "Transiciones de controles y entradas de afiches."
+      },
+      {
+        "name": "m-ease-enter",
+        "value": "cubic-bezier(.22,1,.36,1)",
+        "purpose": "Brindis, selección de producto y cambio de fotos."
+      },
+      {
+        "name": "m-in",
+        "value": "150ms",
+        "purpose": "Cambio de color al pasar el puntero."
+      },
+      {
+        "name": "m-out",
+        "value": "120ms",
+        "purpose": "Regreso al color inicial."
+      },
+      {
+        "name": "m-press",
+        "value": "90ms",
+        "purpose": "Respuesta al pulsar."
+      },
+      {
+        "name": "unfold",
+        "value": "330ms",
+        "purpose": "Apertura de la carta."
+      },
+      {
+        "name": "product",
+        "value": "560ms",
+        "purpose": "Cambio de focca y de la postal principal."
+      },
+      {
+        "name": "detail",
+        "value": "730ms",
+        "purpose": "Cambio de la postal pequeña."
+      },
+      {
+        "name": "toast",
+        "value": "980ms",
+        "purpose": "Brindis de la foca."
+      },
+      {
+        "name": "picture-develops",
+        "value": "1120ms",
+        "purpose": "Revelado inicial de la imagen."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "cabecera-compacta",
+        "value": "370px"
+      },
+      {
+        "name": "acciones-plan",
+        "value": "600px"
+      },
+      {
+        "name": "indice-y-acciones-modo",
+        "value": "700px"
+      },
+      {
+        "name": "sandwich",
+        "value": "800px"
+      },
+      {
+        "name": "modo-y-plan",
+        "value": "840px"
+      },
+      {
+        "name": "ciudad",
+        "value": "900px"
+      },
+      {
+        "name": "vertical",
+        "value": "1/1"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Pedí esta focca",
+      "kind": "button",
+      "refersTo": "button-order",
+      "description": "Consulta por el producto elegido.",
+      "html": "<div class=\"ds-panel-button-order\"><a class=\"ds-order\" href=\"https://wa.me/5492625590073?text=%C2%A1Hola%2C%20La%20Focca!%20Quer%C3%ADa%20consultar%20por%20el%20s%C3%A1ndwich%20Salitroso.\" target=\"_blank\" rel=\"noopener noreferrer\"><svg aria-hidden=\"true\" fill=\"currentColor\" class=\"ds-icon\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z\"/></svg>Pedí esta focca</a></div>",
+      "css": ".ds-panel-button-order{background:var(--blue,#0626a1);padding:14px;display:inline-flex}\n.ds-order{display:inline-flex;align-items:center;justify-content:center;gap:.65em;min-height:clamp(48px,4cqi,76px);padding:0 1.6em;border:0;border-radius:60px;background:var(--orange,#ff702e);color:#041650;font:950 clamp(15px, 1.24cqi, 24px)/1.3 DM, sans-serif;text-decoration:none;cursor:pointer;letter-spacing:.015em;text-transform:uppercase;}\n.ds-order .ds-icon{width:1.33em;height:1.33em}\n.ds-order:hover{background:var(--paper,#fff4df);color:#041650}\n.ds-order:focus-visible{outline:3px solid var(--paper,#fff4df);outline-offset:5px}\n@media(prefers-reduced-motion:no-preference){.ds-order{transition:background-color var(--m-out,120ms) var(--ease,cubic-bezier(.19,1,.22,1)),color var(--m-out,120ms) var(--ease,cubic-bezier(.19,1,.22,1)),transform var(--m-press,90ms) var(--ease,cubic-bezier(.19,1,.22,1))}.ds-order:hover{transition-duration:var(--m-in,150ms),var(--m-in,150ms),var(--m-press,90ms)}\n@media(hover:hover) and (pointer:fine){.ds-order:hover{transform:translateY(-2px)}}.ds-order:active{transform:translateY(1px) scale(.985)}}"
+    },
+    {
+      "name": "Activá modo Focca",
+      "kind": "button",
+      "refersTo": "button-modo",
+      "description": "Acceso a la carta desde la portada naranja.",
+      "html": "<div class=\"ds-panel-button-modo\"><button class=\"ds-modo\" type=\"button\">Activá modo Focca<svg class=\"ds-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3v18M3 12h18\"/></svg></button></div>",
+      "css": ".ds-panel-button-modo{background:var(--orange,#ff702e);padding:14px;display:inline-flex}\n.ds-modo{display:inline-flex;align-items:center;justify-content:center;gap:.65em;min-height:clamp(56px,4.4vw,77px);padding:0 1.6em;border:0;border-radius:60px;background:#061971;color:var(--paper,#fff4df);font:950 clamp(15px, 1.15vw, 21px)/1.3 DM, sans-serif;text-decoration:none;cursor:pointer;letter-spacing:.015em;text-transform:uppercase;}\n.ds-modo .ds-icon{width:1.33em;height:1.33em}\n.ds-modo:hover{background:var(--paper,#fff4df);color:#061971}\n.ds-modo:focus-visible{outline:3px solid #061971;outline-offset:5px}\n@media(prefers-reduced-motion:no-preference){.ds-modo{transition:background-color var(--m-out,120ms) var(--ease,cubic-bezier(.19,1,.22,1)),color var(--m-out,120ms) var(--ease,cubic-bezier(.19,1,.22,1)),transform var(--m-press,90ms) var(--ease,cubic-bezier(.19,1,.22,1))}.ds-modo:hover{transition-duration:var(--m-in,150ms),var(--m-in,150ms),var(--m-press,90ms)}\n@media(hover:hover) and (pointer:fine){.ds-modo:hover{transform:translateY(-2px)}}.ds-modo:active{transform:translateY(1px) scale(.985)}}"
+    },
+    {
+      "name": "Pedí tu focca · Modo",
+      "kind": "button",
+      "refersTo": "button-modo-secondary",
+      "description": "Consulta general sobre fondo naranja.",
+      "html": "<div class=\"ds-panel-button-modo-secondary\"><a class=\"ds-modo-secondary\" href=\"https://wa.me/5492625590073?text=%C2%A1Hola%2C%20La%20Focca!%20Quer%C3%ADa%20consultar%20por%20las%20focaccias%20y%20hacer%20un%20pedido.\" target=\"_blank\" rel=\"noopener noreferrer\"><svg aria-hidden=\"true\" fill=\"currentColor\" class=\"ds-icon\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z\"/></svg>Pedí tu focca</a></div>",
+      "css": ".ds-panel-button-modo-secondary{background:var(--orange,#ff702e);padding:14px;display:inline-flex}\n.ds-modo-secondary{display:inline-flex;align-items:center;justify-content:center;gap:.65em;min-height:clamp(56px,4.4vw,77px);padding:0 1.6em;border:2px solid #061971;border-radius:60px;background:transparent;color:#061971;font:950 clamp(15px, 1.15vw, 21px)/1.3 DM, sans-serif;text-decoration:none;cursor:pointer;letter-spacing:.015em;text-transform:uppercase;}\n.ds-modo-secondary .ds-icon{width:1.33em;height:1.33em}\n.ds-modo-secondary:hover{background:#061971;color:var(--paper,#fff4df)}\n.ds-modo-secondary:focus-visible{outline:3px solid #061971;outline-offset:5px}\n@media(prefers-reduced-motion:no-preference){.ds-modo-secondary{transition:background-color var(--m-out,120ms) var(--ease,cubic-bezier(.19,1,.22,1)),color var(--m-out,120ms) var(--ease,cubic-bezier(.19,1,.22,1)),transform var(--m-press,90ms) var(--ease,cubic-bezier(.19,1,.22,1))}.ds-modo-secondary:hover{transition-duration:var(--m-in,150ms),var(--m-in,150ms),var(--m-press,90ms)}\n@media(hover:hover) and (pointer:fine){.ds-modo-secondary:hover{transform:translateY(-2px)}}.ds-modo-secondary:active{transform:translateY(1px) scale(.985)}}"
+    },
+    {
+      "name": "Vení a La Focca",
+      "kind": "button",
+      "refersTo": "button-plan",
+      "description": "Ubicación del local junto a las postales.",
+      "html": "<div class=\"ds-panel-button-plan\"><a class=\"ds-plan\" href=\"https://maps.app.goo.gl/kyZqkwL1DnrDRZ5A8\" target=\"_blank\" rel=\"noopener noreferrer\"><svg class=\"ds-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 10c0 5.3-8 12-8 12S4 15.3 4 10a8 8 0 1 1 16 0Z\"/><circle cx=\"12\" cy=\"10\" r=\"2.9\"/></svg>Vení a La Focca</a></div>",
+      "css": ".ds-panel-button-plan{background:var(--paper,#fff4df);padding:14px;display:inline-flex}\n.ds-plan{display:inline-flex;align-items:center;justify-content:center;gap:.65em;min-height:clamp(56px,4.4vw,77px);padding:0 1.35em;border:0;border-radius:60px;background:#072997;color:var(--paper,#fff4df);font:950 clamp(14px, 1.16cqi, 23px)/1.3 DM, sans-serif;text-decoration:none;cursor:pointer;letter-spacing:.015em;text-transform:uppercase;}\n.ds-plan .ds-icon{width:1.33em;height:1.33em}\n.ds-plan:hover{background:var(--orange,#ff702e);color:var(--navy,#06196b)}\n.ds-plan:focus-visible{outline:3px solid #072997;outline-offset:5px}\n@media(prefers-reduced-motion:no-preference){.ds-plan{transition:background-color var(--m-out,120ms) var(--ease,cubic-bezier(.19,1,.22,1)),color var(--m-out,120ms) var(--ease,cubic-bezier(.19,1,.22,1)),transform var(--m-press,90ms) var(--ease,cubic-bezier(.19,1,.22,1))}.ds-plan:hover{transition-duration:var(--m-in,150ms),var(--m-in,150ms),var(--m-press,90ms)}\n@media(hover:hover) and (pointer:fine){.ds-plan:hover{transform:translateY(-2px)}}.ds-plan:active{transform:translateY(1px) scale(.985)}}"
+    },
+    {
+      "name": "Pedí tu focca · Plan",
+      "kind": "button",
+      "refersTo": "button-plan-secondary",
+      "description": "Consulta general junto al mapa.",
+      "html": "<div class=\"ds-panel-button-plan-secondary\"><a class=\"ds-plan-secondary\" href=\"https://wa.me/5492625590073?text=%C2%A1Hola%2C%20La%20Focca!%20Quer%C3%ADa%20consultar%20por%20las%20focaccias%20y%20hacer%20un%20pedido.\" target=\"_blank\" rel=\"noopener noreferrer\"><svg aria-hidden=\"true\" fill=\"currentColor\" class=\"ds-icon\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z\"/></svg>Pedí tu focca</a></div>",
+      "css": ".ds-panel-button-plan-secondary{background:var(--paper,#fff4df);padding:14px;display:inline-flex}\n.ds-plan-secondary{display:inline-flex;align-items:center;justify-content:center;gap:.65em;min-height:clamp(56px,4.4vw,77px);padding:0 1.35em;border:2px solid #072997;border-radius:60px;background:transparent;color:#072997;font:950 clamp(14px, 1.16cqi, 23px)/1.3 DM, sans-serif;text-decoration:none;cursor:pointer;letter-spacing:.015em;text-transform:uppercase;}\n.ds-plan-secondary .ds-icon{width:1.33em;height:1.33em}\n.ds-plan-secondary:hover{background:#072997;color:var(--paper,#fff4df)}\n.ds-plan-secondary:focus-visible{outline:3px solid #072997;outline-offset:5px}\n@media(prefers-reduced-motion:no-preference){.ds-plan-secondary{transition:background-color var(--m-out,120ms) var(--ease,cubic-bezier(.19,1,.22,1)),color var(--m-out,120ms) var(--ease,cubic-bezier(.19,1,.22,1)),transform var(--m-press,90ms) var(--ease,cubic-bezier(.19,1,.22,1))}.ds-plan-secondary:hover{transition-duration:var(--m-in,150ms),var(--m-in,150ms),var(--m-press,90ms)}\n@media(hover:hover) and (pointer:fine){.ds-plan-secondary:hover{transform:translateY(-2px)}}.ds-plan-secondary:active{transform:translateY(1px) scale(.985)}}"
+    },
+    {
+      "name": "Otra postal",
+      "kind": "button",
+      "refersTo": "button-postal",
+      "description": "Cambio de las dos fotos de la vereda.",
+      "html": "<div class=\"ds-panel-button-postal\"><button class=\"ds-postal\" type=\"button\">Otra postal<svg class=\"ds-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 3v6h-6M3 21v-6h6M4 9a8.5 8.5 0 0 1 16.6-.7M3.4 15.7A8.5 8.5 0 0 0 20 15\"/></svg></button></div>",
+      "css": ".ds-panel-button-postal{background:var(--paper,#fff4df);padding:14px;display:inline-flex}\n.ds-postal{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:clamp(48px,4.25cqi,72px);padding:0 1.2em;border:0;border-radius:50px;background:var(--blue,#0626a1);color:var(--paper,#fff4df);font:700 clamp(23px, 2.03cqi, 38px)/1 Caveat, cursive;text-decoration:none;cursor:pointer;}\n.ds-postal .ds-icon{width:.9em;height:.9em}\n.ds-postal:hover{background:var(--blue,#0626a1);color:var(--paper,#fff4df)}\n.ds-postal:focus-visible{outline:3px solid var(--orange,#ff702e);outline-offset:5px}\n@media(prefers-reduced-motion:no-preference){.ds-postal{transition:background-color var(--m-out,120ms) var(--ease,cubic-bezier(.19,1,.22,1)),color var(--m-out,120ms) var(--ease,cubic-bezier(.19,1,.22,1)),transform var(--m-press,90ms) var(--ease,cubic-bezier(.19,1,.22,1))}.ds-postal:hover{transition-duration:var(--m-in,150ms),var(--m-in,150ms),var(--m-press,90ms)}.ds-postal .ds-icon{transition:rotate .42s var(--ease,cubic-bezier(.19,1,.22,1))}.ds-postal:is(:hover,:focus-visible) .ds-icon{rotate:140deg}\n@media(hover:hover) and (pointer:fine){.ds-postal:hover{transform:translateY(-1px)}}.ds-postal:active{transform:translateY(1px) scale(.985)}}"
+    },
+    {
+      "name": "Volver a propuestas",
+      "kind": "nav",
+      "refersTo": "nav-back",
+      "description": "Vuelta al comparador desde el encabezado.",
+      "html": "<nav class=\"ds-panel-nav-back\"><a class=\"ds-nav\" href=\"index.html\"><svg class=\"ds-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 12H2m8-8-8 8 8 8\"/></svg>Propuestas</a></nav>",
+      "css": ".ds-panel-nav-back{background:var(--paper,#fff4df);padding:14px;display:inline-flex}\n.ds-nav{display:inline-flex;align-items:center;justify-content:center;gap:.65em;min-height:44px;padding:0 1.15em;border:1.6px solid #072997;border-radius:50px;background:transparent;color:#072997;font:750 clamp(14px, 1.05vw, 20px)/1.3 DM, sans-serif;text-decoration:none;cursor:pointer;}\n.ds-nav .ds-icon{width:1.2em;height:1.2em}\n.ds-nav:hover{background:#072997;color:var(--paper,#fff4df)}\n.ds-nav:focus-visible{outline:3px solid #072997;outline-offset:5px}\n@media(prefers-reduced-motion:no-preference){.ds-nav{transition:background-color var(--m-out,120ms) var(--ease,cubic-bezier(.19,1,.22,1)),color var(--m-out,120ms) var(--ease,cubic-bezier(.19,1,.22,1)),transform var(--m-press,90ms) var(--ease,cubic-bezier(.19,1,.22,1))}.ds-nav:hover{transition-duration:var(--m-in,150ms),var(--m-in,150ms),var(--m-press,90ms)}\n@media(hover:hover) and (pointer:fine){.ds-nav:hover{transform:translateY(-1px)}}.ds-nav:active{transform:translateY(1px) scale(.985)}}"
+    },
+    {
+      "name": "Elegí tu focca",
+      "kind": "chip",
+      "refersTo": "choice",
+      "description": "Selección única para cambiar el producto y la consulta.",
+      "html": "<fieldset class=\"ds-options\"><legend>Elegí tu focca</legend><label><input type=\"radio\" name=\"ds-focca\" value=\"Salitroso\" checked><span>Salitroso</span></label><label><input type=\"radio\" name=\"ds-focca\" value=\"Boule\"><span>Boule</span></label><label><input type=\"radio\" name=\"ds-focca\" value=\"KM 0\"><span>KM 0</span></label><label><input type=\"radio\" name=\"ds-focca\" value=\"Atuel\"><span>Atuel</span></label></fieldset>",
+      "css": ".ds-options{display:flex;flex-wrap:wrap;gap:6px;min-width:0;padding:14px;border:0;background:var(--blue,#0626a1);color:var(--paper,#fff4df);font:750 clamp(14px,1.17cqi,23px)/1.3 DM,sans-serif}\n.ds-options legend{float:left;width:100%;font-weight:800;margin-bottom:8px}\n.ds-options label{position:relative}\n.ds-options input{position:absolute;inset:0;appearance:none;margin:0;width:100%;height:100%;cursor:pointer;border-radius:60px}\n.ds-options span{display:flex;align-items:center;justify-content:center;min-width:5.7em;height:clamp(46px,3.95cqi,72px);border:1.5px solid #fff4dfab;border-radius:50px}\n.ds-options input:checked+span{background:var(--paper,#fff4df);color:var(--blue,#0626a1)}\n.ds-options input:focus-visible{outline:3px solid var(--paper,#fff4df);outline-offset:2px}\n.ds-options label:hover span{border-color:var(--paper,#fff4df)}\n@media(prefers-reduced-motion:no-preference){.ds-options span{transition:background-color .22s,color .22s,translate .18s}.ds-options label:hover span{translate:0 -2px}}"
+    },
+    {
+      "name": "Brindá con la foca",
+      "kind": "button",
+      "refersTo": "mascot",
+      "description": "Mascota interactiva de Modo Focca.",
+      "html": "<div class=\"ds-stage\"><button type=\"button\" class=\"ds-friend\" aria-label=\"Brindá con la foca\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"158 189 708 658\" class=\"ds-seal\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"15\" stroke-linejoin=\"round\" stroke-linecap=\"round\" aria-hidden=\"true\"><g class=\"ds-chair\"><path d=\"M527 316Q541 271 590 278L797 307C835 311 847 338 834 369L766 544M710 536L782 348M717 617L766 739C777 764 830 752 815 714L765 594M636 627L575 768C557 811 613 816 624 791L698 624M377 720L580 762M572 690L602 697M663 712L758 724M683 661L742 668\"/></g><g class=\"ds-toast\" fill=\"var(--fur,var(--orange,#ff702e))\"><path d=\"M351 535C294 514 261 454 273 405Q280 379 302 375L385 437L450 482L410 544Z\"/><path d=\"M347 316A59 59 0 1 0 309 368\"/><path d=\"M253 308A35 35 0 1 1 315 334L286 348Q252 337 253 308Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M289 311L239 308M288 312L273 274M289 311L311 279M289 311L327 308M289 311L290 353M289 310L255 343\" stroke=\"var(--fur,var(--orange,#ff702e))\" stroke-width=\"7\"/><path d=\"M309 398L298 329Q296 315 310 315L344 314L324 244C316 220 359 205 367 225L381 309L411 308Q432 308 426 335L404 443Q402 461 386 460L336 462\"/><path d=\"M321 354C354 341 358 368 398 349L380 445L334 446Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M280 391Q302 366 345 379C365 385 367 408 354 410C372 414 372 444 355 445Q371 465 349 473L308 457L288 410Z\" stroke=\"none\"/><path d=\"M301 377Q344 365 360 388Q369 402 356 410Q369 411 368 428Q368 441 355 445Q365 450 362 461\" stroke-width=\"9\"/><path d=\"M322 413Q336 407 356 410M322 448Q339 442 355 445\" stroke-width=\"8\"/></g><g fill=\"var(--fur,var(--orange,#ff702e))\"><path d=\"M268 636C254 582 332 510 408 518Q431 487 454 464L451 441L435 447C419 451 415 429 428 425Q411 411 426 398Q414 366 463 377Q465 335 493 336C548 291 644 298 679 374Q703 422 712 531Q713 597 627 653C593 714 464 672 395 663Q349 658 365 706C411 826 351 825 340 816Q316 822 296 793Q275 793 266 759Q236 779 218 769C172 769 160 701 268 636Z\"/><path stroke-width=\"9\" d=\"M251 648Q275 630 311 617M409 518Q429 519 445 525M218 767Q224 731 244 710M266 759Q270 726 288 700M296 793Q303 768 315 746M338 814Q344 798 346 770\"/><path d=\"M632 620L666 573L768 540C810 525 822 575 794 586L669 633Q637 642 632 620Z\" stroke-width=\"13\"/><path d=\"M663 524C613 502 544 553 538 612Q535 644 567 643Q582 655 597 648Q624 657 637 625L652 586Q654 578 669 576\" stroke-width=\"12\"/><path d=\"M567 641Q569 613 580 596M598 648Q598 626 607 603\" stroke-width=\"8\"/></g><g stroke-width=\"7\"><path d=\"M427 399Q451 392 480 406M428 425Q452 415 477 421M452 441Q457 434 476 434M599 427Q623 422 649 433M596 440Q620 441 642 455M592 455Q614 461 630 475\"/><path d=\"M506 430C509 447 530 440 536 429Q550 456 568 438M536 429L538 413\" stroke-width=\"10\"/><path d=\"M533 404Q517 405 530 420Q537 429 551 419Q564 405 544 405Z\" fill=\"currentColor\" stroke=\"none\"/></g><g class=\"ds-shades\" fill=\"currentColor\" stroke=\"none\"><path d=\"M479 358Q478 348 488 351L597 365Q633 368 658 380Q668 395 652 391L638 387Q632 386 629 394C618 429 559 423 561 383Q560 372 545 375Q542 376 540 383C528 416 480 406 481 380Z\"/></g></svg></button></div>",
+      "css": ".ds-stage{background:var(--orange,#ff702e);padding:18px;--fur:var(--orange,#ff702e);display:inline-block}\n.ds-friend{display:block;width:min(100%,280px);padding:0;border:0;border-radius:50%;background:transparent;cursor:pointer;color:#061971}\n.ds-friend:focus-visible{outline:3px solid #061971;outline-offset:10px}\n.ds-friend .ds-seal{display:block;width:100%;rotate:-3deg;overflow:visible}\n@media(prefers-reduced-motion:no-preference){.ds-friend .ds-seal{transition:rotate .48s var(--ease,cubic-bezier(.19,1,.22,1))}.ds-friend:hover .ds-seal{rotate:0deg}.ds-friend .ds-shades{transition:translate .32s var(--ease,cubic-bezier(.19,1,.22,1))}.ds-friend:is(:hover,:focus-visible) .ds-shades{translate:0 -10px}.ds-friend .ds-toast{transform-box:fill-box;transform-origin:80% 98%}.ds-friend:active .ds-toast{rotate:-14deg}}"
+    },
+    {
+      "name": "Propuesta 02",
+      "kind": "card",
+      "refersTo": "cover-modo",
+      "description": "Afiche enlazado a la segunda propuesta.",
+      "html": "<a class=\"ds-cover\" href=\"modo.html\" aria-label=\"Ver propuesta 02 · Modo Focca\"><div class=\"ds-poster\" aria-hidden=\"true\"><div class=\"ds-arc\">Modo<br>Focca.</div><svg aria-hidden=\"true\" viewBox=\"0 0 80 96\" class=\"ds-flash\" fill=\"currentColor\"><path d=\"M40 0C42 31 49 44 80 48C49 51 43 64 40 96C37 65 31 53 0 48C31 44 37 31 40 0Z\"/></svg><svg aria-hidden=\"true\" viewBox=\"0 0 80 96\" class=\"ds-flash\" fill=\"currentColor\"><path d=\"M40 0C42 31 49 44 80 48C49 51 43 64 40 96C37 65 31 53 0 48C31 44 37 31 40 0Z\"/></svg><svg aria-hidden=\"true\" viewBox=\"0 0 80 96\" class=\"ds-flash\" fill=\"currentColor\"><path d=\"M40 0C42 31 49 44 80 48C49 51 43 64 40 96C37 65 31 53 0 48C31 44 37 31 40 0Z\"/></svg><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"158 189 708 658\" class=\"ds-seal\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"15\" stroke-linejoin=\"round\" stroke-linecap=\"round\" aria-hidden=\"true\"><g class=\"ds-chair\"><path d=\"M527 316Q541 271 590 278L797 307C835 311 847 338 834 369L766 544M710 536L782 348M717 617L766 739C777 764 830 752 815 714L765 594M636 627L575 768C557 811 613 816 624 791L698 624M377 720L580 762M572 690L602 697M663 712L758 724M683 661L742 668\"/></g><g class=\"ds-toast\" fill=\"var(--fur,var(--orange,#ff702e))\"><path d=\"M351 535C294 514 261 454 273 405Q280 379 302 375L385 437L450 482L410 544Z\"/><path d=\"M347 316A59 59 0 1 0 309 368\"/><path d=\"M253 308A35 35 0 1 1 315 334L286 348Q252 337 253 308Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M289 311L239 308M288 312L273 274M289 311L311 279M289 311L327 308M289 311L290 353M289 310L255 343\" stroke=\"var(--fur,var(--orange,#ff702e))\" stroke-width=\"7\"/><path d=\"M309 398L298 329Q296 315 310 315L344 314L324 244C316 220 359 205 367 225L381 309L411 308Q432 308 426 335L404 443Q402 461 386 460L336 462\"/><path d=\"M321 354C354 341 358 368 398 349L380 445L334 446Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M280 391Q302 366 345 379C365 385 367 408 354 410C372 414 372 444 355 445Q371 465 349 473L308 457L288 410Z\" stroke=\"none\"/><path d=\"M301 377Q344 365 360 388Q369 402 356 410Q369 411 368 428Q368 441 355 445Q365 450 362 461\" stroke-width=\"9\"/><path d=\"M322 413Q336 407 356 410M322 448Q339 442 355 445\" stroke-width=\"8\"/></g><g fill=\"var(--fur,var(--orange,#ff702e))\"><path d=\"M268 636C254 582 332 510 408 518Q431 487 454 464L451 441L435 447C419 451 415 429 428 425Q411 411 426 398Q414 366 463 377Q465 335 493 336C548 291 644 298 679 374Q703 422 712 531Q713 597 627 653C593 714 464 672 395 663Q349 658 365 706C411 826 351 825 340 816Q316 822 296 793Q275 793 266 759Q236 779 218 769C172 769 160 701 268 636Z\"/><path stroke-width=\"9\" d=\"M251 648Q275 630 311 617M409 518Q429 519 445 525M218 767Q224 731 244 710M266 759Q270 726 288 700M296 793Q303 768 315 746M338 814Q344 798 346 770\"/><path d=\"M632 620L666 573L768 540C810 525 822 575 794 586L669 633Q637 642 632 620Z\" stroke-width=\"13\"/><path d=\"M663 524C613 502 544 553 538 612Q535 644 567 643Q582 655 597 648Q624 657 637 625L652 586Q654 578 669 576\" stroke-width=\"12\"/><path d=\"M567 641Q569 613 580 596M598 648Q598 626 607 603\" stroke-width=\"8\"/></g><g stroke-width=\"7\"><path d=\"M427 399Q451 392 480 406M428 425Q452 415 477 421M452 441Q457 434 476 434M599 427Q623 422 649 433M596 440Q620 441 642 455M592 455Q614 461 630 475\"/><path d=\"M506 430C509 447 530 440 536 429Q550 456 568 438M536 429L538 413\" stroke-width=\"10\"/><path d=\"M533 404Q517 405 530 420Q537 429 551 419Q564 405 544 405Z\" fill=\"currentColor\" stroke=\"none\"/></g><g class=\"ds-shades\" fill=\"currentColor\" stroke=\"none\"><path d=\"M479 358Q478 348 488 351L597 365Q633 368 658 380Q668 395 652 391L638 387Q632 386 629 394C618 429 559 423 561 383Q560 372 545 375Q542 376 540 383C528 416 480 406 481 380Z\"/></g></svg></div><div class=\"ds-open\">Propuesta 02<svg class=\"ds-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 20 20 4M5 4h15v15\"/></svg></div></a>",
+      "css": ".ds-cover{display:block;width:min(100%,280px);container-type:inline-size;text-decoration:none;color:#092893;background:var(--paper,#fff4df);--fur:var(--orange,#ff702e)}\n.ds-cover:focus-visible{outline:3px solid currentColor;outline-offset:5px}\n.ds-poster{background:var(--orange,#ff702e);color:var(--p-ink,#061c82);position:relative;aspect-ratio:.84;overflow:hidden;border-radius:clamp(10px,1.05vw,18px)}\n.ds-arc{position:absolute;top:7.5%;width:100%;text-align:center;font:400 26cqi/.78 Lilita,sans-serif;letter-spacing:-.035em;text-transform:uppercase;rotate:-4deg}\n.ds-cover .ds-seal{position:absolute;width:70%;left:14%;bottom:3.5%;rotate:4deg}\n.ds-flash{position:absolute;width:6%;top:10%;right:4%;color:var(--paper,#fff4df);rotate:12deg}\n.ds-flash:nth-of-type(2){left:7%;top:52%;width:10%;rotate:-12deg}\n.ds-flash:nth-of-type(3){top:78%;right:9%;width:7%}\n.ds-open{display:flex;align-items:center;justify-content:space-between;padding-top:clamp(12px,1.2vw,24px);font:850 clamp(14px,1.18vw,23px)/1 DM,sans-serif;text-transform:uppercase;letter-spacing:.035em}\n.ds-open .ds-icon{width:clamp(38px,3.25vw,65px);height:auto;aspect-ratio:1;box-sizing:border-box;border:1.7px solid #092893;border-radius:100%;padding:.57em}\n.ds-cover:is(:hover,:focus-visible) .ds-icon{color:var(--paper,#fff4df);background:#092893}\n@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.ds-cover{transition:transform .32s var(--ease,cubic-bezier(.19,1,.22,1))}.ds-cover:hover{transform:translateY(-3px)}.ds-cover .ds-seal{transition:scale .52s var(--ease,cubic-bezier(.19,1,.22,1))}.ds-cover:hover .ds-seal{scale:1.03}.ds-cover:hover .ds-shades{translate:0 -10px}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "El afiche de la vereda",
+    "overview": "El cartel de chapa, las mesas naranjas y la carta crema le dan identidad a La Focca. La marca conserva su silueta y la foca brinda en reposera, con anteojos y vaso en mano.\n\nCada afiche tiene un protagonista. En el primero se ve la miga, en el segundo brinda la foca y en el tercero se comparte la mesa. Las tres portadas usan voseo y mantienen a la vista la dirección, el horario y el acceso a WhatsApp.",
+    "keyCharacteristics": [
+      "Titulares grandes con una tipografía propia por propuesta.",
+      "Fondos lisos, recortes de producto y fotos del local.",
+      "Controles redondeados con texto e íconos de trazo simple."
+    ],
+    "rules": [
+      {
+        "name": "Color de fondo",
+        "body": "Usá azul detrás del sándwich, naranja detrás de la foca y crema detrás de las postales.",
+        "section": "colors"
+      },
+      {
+        "name": "Una voz por afiche",
+        "body": "Repetí la tipografía de cada portada en su miniatura y mantené DM Sans en la navegación.",
+        "section": "typography"
+      },
+      {
+        "name": "Sombras de objetos",
+        "body": "Reservá el volumen para el producto, las postales y la calcomanía. Dejá planos los botones.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Conservá la silueta del logo y los detalles de la foca de los SVG de marca.",
+      "Mostrá el local con fotos auténticas e identificá las recreaciones de producto en el texto alternativo.",
+      "Mantené la selección y el foco visibles con teclado y movimiento reducido."
+    ],
+    "donts": [
+      "No sustituyas el logo por texto compuesto con la fuente del título.",
+      "No presentes una consulta por WhatsApp como un pedido confirmado."
+    ]
+  }
+}
